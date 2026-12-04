@@ -1,1 +1,551 @@
-[]
+[
+  {
+    "id": "red-acc-001",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 1,
+    "prompt": "Elige la palabra escrita correctamente.",
+    "options": [
+      "exámen",
+      "cáracter",
+      "árbol",
+      "juvénil",
+      "virgén"
+    ],
+    "answer": 2,
+    "explanation": "**Árbol** es llana (grave) terminada en consonante distinta de n o s → lleva tilde. Examen y virgen son llanas en -n (sin tilde); carácter lleva la tilde en la «á» de -rác-; juvenil es aguda en -l (sin tilde).",
+    "tip": "Agudas: tilde si terminan en n, s o vocal. Llanas: tilde si NO terminan en n, s o vocal. Esdrújulas: siempre.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-acc-002",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 1,
+    "prompt": "¿Cuál de estas palabras, escrita aquí sin tilde, **debe** llevarla?",
+    "options": [
+      "reloj",
+      "pared",
+      "musica",
+      "joven",
+      "canta"
+    ],
+    "answer": 2,
+    "explanation": "Mú-si-ca es **esdrújula** y todas las esdrújulas llevan tilde: música. Reloj y pared son agudas en j/d; joven y canta son llanas en n y vocal.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-acc-003",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 2,
+    "prompt": "Elige la oración correctamente acentuada.",
+    "options": [
+      "El me dijo que tu no querías te.",
+      "Él me dijo que tú no querías té.",
+      "Él me dijo que tu no querías té.",
+      "El me dijo que tú no querías té."
+    ],
+    "answer": 1,
+    "explanation": "**Él** (pronombre) ≠ el (artículo); **tú** (pronombre) ≠ tu (posesivo); **té** (bebida) ≠ te (pronombre). En la oración los tres son pronombre / pronombre / bebida.",
+    "tip": "Tilde diacrítica: distingue monosílabos con distinta función (él/el, tú/tu, mí/mi, sé/se, té/te, dé/de, más/mas, sí/si).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-acc-004",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 2,
+    "prompt": "¿En cuál palabra la tilde se debe a un **hiato**?",
+    "options": [
+      "canción",
+      "maíz",
+      "árbol",
+      "camión",
+      "lápiz"
+    ],
+    "answer": 1,
+    "explanation": "**Ma-íz** es aguda terminada en z, así que por la regla general no llevaría tilde; la lleva porque la «í» tónica forma **hiato** con la «a». Canción y camión llevan tilde por ser agudas en -n; árbol y lápiz por ser llanas no terminadas en n, s o vocal.",
+    "tip": "Vocal cerrada tónica (í, ú) junto a vocal abierta (a, e, o) siempre lleva tilde, aunque rompa las reglas generales: día, baúl, maíz, oír.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-acc-005",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 2,
+    "prompt": "¿Qué serie está correctamente escrita?",
+    "options": [
+      "dió, fué, vió",
+      "dio, fue, vio",
+      "dió, fue, vió",
+      "dio, fué, vio"
+    ],
+    "answer": 1,
+    "explanation": "Los monosílabos **no llevan tilde** (salvo la diacrítica): dio, fue, vio, fui, ti. Llevarla es una falta frecuente.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-acc-006",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 2,
+    "prompt": "Elige la oración correcta.",
+    "options": [
+      "No sé porque no viniste; dime el por qué.",
+      "No sé por qué no viniste; dime el porqué.",
+      "No sé porqué no viniste; dime el porque.",
+      "No sé por que no viniste; dime el porqué."
+    ],
+    "answer": 1,
+    "explanation": "**Por qué** (separado y con tilde) introduce una pregunta, también indirecta («no sé por qué…»). **El porqué** es sustantivo (= la causa). **Porque** (junto, sin tilde) introduce una causa.",
+    "tip": "Si puedes poner «el» delante → porqué. Si es pregunta (directa o indirecta) → por qué. Si responde → porque.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-acc-007",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 2,
+    "prompt": "Elige la oración correcta.",
+    "options": [
+      "Pregúntale cuando llega el tren.",
+      "Preguntale cuándo llega el tren.",
+      "Pregúntale cuándo llega el tren.",
+      "Preguntale cuando llega el tren."
+    ],
+    "answer": 2,
+    "explanation": "**Pregúntale** es esdrújula (pre-gún-ta-le) → tilde. **Cuándo** lleva tilde porque introduce una pregunta indirecta.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-acc-008",
+    "section": "redaccion",
+    "topic": "acentuación",
+    "difficulty": 3,
+    "prompt": "Elige la oración correcta.",
+    "options": [
+      "Aun no ha llegado, aún cuando salió temprano.",
+      "Aún no ha llegado, aun cuando salió temprano.",
+      "Aún no ha llegado, aún cuando salió temprano.",
+      "Aun no ha llegado, aun cuando salió temprano."
+    ],
+    "answer": 1,
+    "explanation": "**Aún** con tilde = todavía («aún no ha llegado»). **Aun** sin tilde = incluso / aunque («aun cuando salió temprano»).",
+    "tip": "Sustituye por «todavía»: si funciona, lleva tilde.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-pun-009",
+    "section": "redaccion",
+    "topic": "puntuación",
+    "difficulty": 1,
+    "prompt": "¿Qué oración usa correctamente la coma?",
+    "options": [
+      "Los alumnos, que estudiaron aprobaron el examen.",
+      "Los alumnos que estudiaron, aprobaron el examen.",
+      "Juan, ven aquí.",
+      "Compré, manzanas, peras y uvas."
+    ],
+    "answer": 2,
+    "explanation": "El **vocativo** (a quien se habla) se separa con coma: «Juan, ven aquí». La B separa sujeto y verbo (prohibido); la A abre un inciso sin cerrarlo; la D pone coma entre verbo y complemento.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-pun-010",
+    "section": "redaccion",
+    "topic": "puntuación",
+    "difficulty": 2,
+    "prompt": "Elige la oración correctamente puntuada.",
+    "options": [
+      "El director de la escuela, anunció las vacaciones.",
+      "El director de la escuela anunció las vacaciones.",
+      "El director, de la escuela anunció las vacaciones.",
+      "El director de la escuela anunció, las vacaciones."
+    ],
+    "answer": 1,
+    "explanation": "**Nunca** se pone coma entre el sujeto y el verbo, aunque el sujeto sea largo. Tampoco entre el verbo y su complemento directo.",
+    "tip": "Error clásico de examen: coma después de un sujeto largo.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-pun-011",
+    "section": "redaccion",
+    "topic": "puntuación",
+    "difficulty": 2,
+    "prompt": "Elige la oración mejor puntuada.",
+    "options": [
+      "Llegué tarde; sin embargo, no me regañaron.",
+      "Llegué tarde sin embargo, no me regañaron.",
+      "Llegué tarde, sin embargo no me regañaron.",
+      "Llegué tarde sin embargo no me regañaron."
+    ],
+    "answer": 0,
+    "explanation": "Cuando «sin embargo» une dos oraciones, va precedido de **punto y coma** (o punto) y seguido de **coma**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-pun-012",
+    "section": "redaccion",
+    "topic": "puntuación",
+    "difficulty": 2,
+    "prompt": "Elige la oración correctamente puntuada.",
+    "options": [
+      "Necesito: paciencia, tiempo y dinero.",
+      "Necesito tres cosas: paciencia, tiempo y dinero.",
+      "Necesito tres cosas; paciencia, tiempo y dinero.",
+      "Necesito tres cosas, paciencia, tiempo, y dinero."
+    ],
+    "answer": 1,
+    "explanation": "Los **dos puntos** anuncian una enumeración después de una palabra que la anticipa («tres cosas»). No deben separar un verbo de su complemento (A). Antes de «y» en una enumeración simple no va coma (D).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-pun-013",
+    "section": "redaccion",
+    "topic": "puntuación",
+    "difficulty": 3,
+    "prompt": "Elige la oración correctamente puntuada.",
+    "options": [
+      "Mi hermano que vive en Monterrey, vendrá mañana.",
+      "Mi hermano, que vive en Monterrey vendrá mañana.",
+      "Mi hermano, que vive en Monterrey, vendrá mañana.",
+      "Mi hermano que, vive en Monterrey, vendrá mañana."
+    ],
+    "answer": 2,
+    "explanation": "El inciso explicativo «que vive en Monterrey» va **entre dos comas**: se abre y se cierra. La A y la B dejan una sola coma, lo que separa sujeto y verbo.",
+    "tip": "Los incisos son como paréntesis: si abres uno, ciérralo.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-pun-014",
+    "section": "redaccion",
+    "topic": "puntuación",
+    "difficulty": 1,
+    "prompt": "Elige la forma correcta.",
+    "options": [
+      "Cuándo llegas?",
+      "¿Cuando llegas?",
+      "¿Cuándo llegas?",
+      "¿Cuándo llegas."
+    ],
+    "answer": 2,
+    "explanation": "En español la interrogación se **abre y se cierra** (¿…?), y el interrogativo «cuándo» lleva tilde.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-con-015",
+    "section": "redaccion",
+    "topic": "concordancia",
+    "difficulty": 1,
+    "prompt": "Elige la oración con concordancia correcta.",
+    "options": [
+      "Los niños jugaba en el parque.",
+      "La gente están contentas.",
+      "La mayoría de los alumnos aprobó el examen.",
+      "Las agua está fría."
+    ],
+    "answer": 2,
+    "explanation": "«La mayoría de los alumnos aprobó» concuerda con el núcleo «mayoría» (también se acepta «aprobaron»). «Gente» es singular → «la gente está contenta».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-con-016",
+    "section": "redaccion",
+    "topic": "concordancia",
+    "difficulty": 2,
+    "prompt": "Elige la oración correcta.",
+    "options": [
+      "Hubieron muchos accidentes ayer.",
+      "Habían muchas personas en la fiesta.",
+      "Hubo muchos accidentes ayer.",
+      "Habrán muchas oportunidades."
+    ],
+    "answer": 2,
+    "explanation": "El verbo **haber** como existencial es impersonal y va **siempre en singular**: hubo, había, habrá. «Muchos accidentes» es complemento, no sujeto.",
+    "tip": "Si puedes cambiar «haber» por «existir» o «ocurrir», va en singular.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-con-017",
+    "section": "redaccion",
+    "topic": "concordancia",
+    "difficulty": 2,
+    "prompt": "Elige la oración correcta.",
+    "options": [
+      "El agua está frío.",
+      "La agua está fría.",
+      "El agua está fría.",
+      "Las agua están frías."
+    ],
+    "answer": 2,
+    "explanation": "«Agua» es femenino; usa el artículo «el» solo para evitar el choque de sonidos (á tónica inicial). El adjetivo sigue siendo femenino: **el agua fría**, las aguas frías.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-con-018",
+    "section": "redaccion",
+    "topic": "concordancia",
+    "difficulty": 3,
+    "prompt": "Elige la oración correcta.",
+    "options": [
+      "Se vende casas.",
+      "Se venden casas.",
+      "Se rentan departamento.",
+      "Se renta departamentos."
+    ],
+    "answer": 1,
+    "explanation": "En la pasiva refleja el verbo concuerda con el sustantivo: **se venden casas** (casas son vendidas), se renta un departamento.",
+    "tip": "Pregúntate qué cosa «es vendida»: si es plural, el verbo va en plural.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-con-019",
+    "section": "redaccion",
+    "topic": "concordancia",
+    "difficulty": 2,
+    "prompt": "Compré una camisa y un pantalón ______ (las dos prendas son de ese color).",
+    "options": [
+      "blanca",
+      "blancas",
+      "blancos",
+      "blanco"
+    ],
+    "answer": 2,
+    "explanation": "Cuando un adjetivo modifica a sustantivos de distinto género, va en **masculino plural**: una camisa y un pantalón **blancos**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-hom-020",
+    "section": "redaccion",
+    "topic": "homófonos",
+    "difficulty": 1,
+    "prompt": "Esta noche voy a ______ la película.",
+    "options": [
+      "haber",
+      "ver",
+      "aver",
+      "a ver"
+    ],
+    "answer": 1,
+    "explanation": "**Ver** = percibir con la vista. «Haber» es verbo auxiliar o existencial; «a ver» es la expresión «vamos a ver»; «aver» no existe.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-hom-021",
+    "section": "redaccion",
+    "topic": "homófonos",
+    "difficulty": 2,
+    "prompt": "______ que llegar temprano; ______ está la oficina.",
+    "options": [
+      "Ahí – Hay",
+      "Hay – Ahí",
+      "Ay – Ahí",
+      "Hay – Ay"
+    ],
+    "answer": 1,
+    "explanation": "**Hay** = verbo haber («hay que»). **Ahí** = adverbio de lugar. **Ay** = interjección de dolor o sorpresa.",
+    "tip": "«El hombre que hay ahí dice ¡ay!».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-hom-022",
+    "section": "redaccion",
+    "topic": "homófonos",
+    "difficulty": 2,
+    "prompt": "El plomero cambió el ______ porque ______ una fuga.",
+    "options": [
+      "tuvo – tubo",
+      "tubo – tuvo",
+      "tubo – tubo",
+      "tuvo – tuvo"
+    ],
+    "answer": 1,
+    "explanation": "**Tubo** = cilindro hueco. **Tuvo** = pasado del verbo tener.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-hom-023",
+    "section": "redaccion",
+    "topic": "homófonos",
+    "difficulty": 2,
+    "prompt": "Ya he ______ la tarea; ahora ______ la basura.",
+    "options": [
+      "echo – hecho",
+      "hecho – echo",
+      "echo – echo",
+      "hecho – hecho"
+    ],
+    "answer": 1,
+    "explanation": "**Hecho** (con h) es participio de hacer («he hecho»). **Echo** (sin h) es del verbo echar («echo la basura»).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-hom-024",
+    "section": "redaccion",
+    "topic": "homófonos",
+    "difficulty": 3,
+    "prompt": "¡Qué ______ tan alta! No creo que el caballo la salte.",
+    "options": [
+      "vaya",
+      "valla",
+      "baya",
+      "balla"
+    ],
+    "answer": 1,
+    "explanation": "**Valla** = cerca o barda. **Vaya** = del verbo ir o interjección. **Baya** = fruto. «Balla» no existe.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-hom-025",
+    "section": "redaccion",
+    "topic": "homófonos",
+    "difficulty": 3,
+    "prompt": "No quiero té, ______ café; ______ hay café, tomaré agua.",
+    "options": [
+      "sino – si no",
+      "si no – sino",
+      "sino – sino",
+      "si no – si no"
+    ],
+    "answer": 0,
+    "explanation": "**Sino** (junto) es conjunción adversativa tras una negación: «no X, sino Y». **Si no** (separado) es condicional: «si no hay café…».",
+    "tip": "Si puedes meter una palabra entre «si» y «no» («si acaso no…»), va separado.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-cnx-026",
+    "section": "redaccion",
+    "topic": "conectores",
+    "difficulty": 1,
+    "prompt": "Estudió mucho; ______, reprobó el examen.",
+    "options": [
+      "por lo tanto",
+      "sin embargo",
+      "además",
+      "es decir",
+      "por ejemplo"
+    ],
+    "answer": 1,
+    "explanation": "Hay **oposición** entre estudiar mucho y reprobar: se necesita un conector adversativo, **sin embargo**. «Por lo tanto» indicaría consecuencia (ilógico).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-cnx-027",
+    "section": "redaccion",
+    "topic": "conectores",
+    "difficulty": 2,
+    "prompt": "El proyecto se retrasó ______ faltaron recursos.",
+    "options": [
+      "aunque",
+      "sin embargo",
+      "porque",
+      "no obstante",
+      "por consiguiente"
+    ],
+    "answer": 2,
+    "explanation": "La falta de recursos es la **causa** del retraso → conector causal **porque**. «Por consiguiente» indicaría que el retraso causó la falta de recursos.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-cnx-028",
+    "section": "redaccion",
+    "topic": "conectores",
+    "difficulty": 2,
+    "prompt": "Llovió toda la noche; ______, las calles amanecieron inundadas.",
+    "options": [
+      "no obstante",
+      "en cambio",
+      "por consiguiente",
+      "aunque",
+      "a pesar de"
+    ],
+    "answer": 2,
+    "explanation": "La inundación es **consecuencia** de la lluvia → **por consiguiente**. «No obstante» y «en cambio» expresan oposición.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-cnx-029",
+    "section": "redaccion",
+    "topic": "conectores",
+    "difficulty": 3,
+    "prompt": "______ el clima era adverso, la expedición continuó su marcha.",
+    "options": [
+      "Debido a que",
+      "Puesto que",
+      "Aunque",
+      "Por lo tanto",
+      "Así que"
+    ],
+    "answer": 2,
+    "explanation": "Clima adverso y continuar la marcha se oponen: se necesita un conector **concesivo**, **aunque**. «Debido a que» y «puesto que» son causales (dirían que el mal clima fue la razón para continuar).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-ord-030",
+    "section": "redaccion",
+    "topic": "orden de oraciones",
+    "difficulty": 2,
+    "prompt": "Ordena las oraciones para formar un texto coherente:\n\n1. Finalmente, se sirve caliente.\n2. Primero, se hierve el agua.\n3. Luego, se agrega el café molido.\n4. Después, se deja reposar cuatro minutos.",
+    "options": [
+      "2, 3, 4, 1",
+      "2, 4, 3, 1",
+      "3, 2, 4, 1",
+      "1, 2, 3, 4",
+      "2, 3, 1, 4"
+    ],
+    "answer": 0,
+    "explanation": "Los marcadores de secuencia indican el orden: **Primero (2) → Luego (3) → Después (4) → Finalmente (1)**.",
+    "tip": "Busca marcadores: primero, luego, después, por último, por ello, en cambio…",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-ord-031",
+    "section": "redaccion",
+    "topic": "orden de oraciones",
+    "difficulty": 3,
+    "prompt": "Ordena las oraciones para formar un párrafo coherente:\n\n1. Por ello, muchas ciudades han comenzado a plantar árboles en sus avenidas.\n2. Las ciudades suelen ser varios grados más calientes que las zonas rurales cercanas.\n3. Este fenómeno, conocido como isla de calor, se debe al asfalto y al concreto.\n4. De esta forma, la sombra y la humedad que liberan ayudan a reducir la temperatura.",
+    "options": [
+      "2, 3, 4, 1",
+      "2, 3, 1, 4",
+      "3, 2, 1, 4",
+      "1, 2, 3, 4",
+      "2, 1, 3, 4"
+    ],
+    "answer": 1,
+    "explanation": "2 presenta el hecho; 3 lo nombra con «Este fenómeno»; 1 da la respuesta con «Por ello»; 4 explica el efecto de los árboles con «De esta forma» (necesita que ya se hayan mencionado). Orden: **2, 3, 1, 4**.",
+    "tip": "Pronombres y demostrativos («este fenómeno», «ello») siempre van después de lo que mencionan.",
+    "source": "generada",
+    "verified": true
+  }
+]

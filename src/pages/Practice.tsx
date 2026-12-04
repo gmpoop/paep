@@ -19,7 +19,7 @@ interface Props {
 }
 
 export function Practice({ mode, section, topic }: Props) {
-  const { state, dispatch, pool } = useStore()
+  const { state, pool } = useStore()
   const [round, setRound] = useState(0)
 
   // La cola se calcula al iniciar cada ronda (no se recalcula al contestar).
@@ -28,22 +28,17 @@ export function Practice({ mode, section, topic }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [mode, section, topic, round, pool],
   )
+  return <Round key={round} queue={queue} mode={mode} section={section} topic={topic} onAgain={() => setRound((r) => r + 1)} />
+}
 
+function Round({ queue, mode, section, topic, onAgain }: Props & { queue: Question[]; onAgain: () => void }) {
+  const { state, dispatch, pool } = useStore()
   const [idx, setIdx] = useState(0)
   const [selected, setSelected] = useState<number | null>(null)
   const [revealed, setRevealed] = useState(false)
   const [start, setStart] = useState(() => Date.now())
   const [stoppedAt, setStoppedAt] = useState<number | undefined>()
   const [results, setResults] = useState<Attempt[]>([])
-
-  useEffect(() => {
-    setIdx(0)
-    setSelected(null)
-    setRevealed(false)
-    setStart(Date.now())
-    setStoppedAt(undefined)
-    setResults([])
-  }, [queue])
 
   useEffect(() => {
     dispatch({ type: 'last', last: { mode, section, topic } })
@@ -76,7 +71,7 @@ export function Practice({ mode, section, topic }: Props) {
     if (done) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault()
-        setRound((r) => r + 1)
+        onAgain()
       }
       return
     }
@@ -160,7 +155,7 @@ export function Practice({ mode, section, topic }: Props) {
       </div>
 
       {done ? (
-        <RoundSummary results={results} onAgain={() => setRound((r) => r + 1)} mode={mode} />
+        <RoundSummary results={results} onAgain={onAgain} mode={mode} />
       ) : (
         q && (
           <>

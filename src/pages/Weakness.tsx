@@ -32,7 +32,7 @@ export function Weakness() {
                 <div className="flex items-center justify-between text-xs text-slate-500">
                   <span>{SECTIONS.find((s) => s.id === r.section)?.short}</span>
                   <span>
-                    {r.correct}/{r.total} intentos · {r.available} preg.
+                    {r.correct}/{r.total} aciertos · {r.available} preg.
                   </span>
                 </div>
                 <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">

@@ -36,7 +36,9 @@ export function Simulacro() {
   const [result, setResult] = useState<{ items: SimItem[]; totalMs: number } | null>(null)
   const [escArmed, setEscArmed] = useState(false)
   const runRef = useRef<Run | null>(null)
-  runRef.current = run
+  useEffect(() => {
+    runRef.current = run
+  }, [run])
 
   const plan = SIMULACRO.map((b) => ({ ...b, available: pool.filter((q) => q.section === b.section).length }))
 

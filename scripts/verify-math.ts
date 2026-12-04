@@ -14,7 +14,10 @@ export function evalCheck(expr: string): number {
   return Number(f(...MATH_VALUES))
 }
 
-/** Convierte una opción ("$1,250", "3/4", "25%", "12 cm²", "-2.5") a número; null si no se puede. */
+/**
+ * Convierte una opción a número; null si no se puede.
+ * Soporta: "$1,250", "3/4", "1 1/2", "25%", "12 cm²", "80°", "x = 4", "14π", "8√2", "-2.5".
+ */
 export function parseOption(o: string): number | null {
   let s = o
     .replace(/\*\*/g, '')
@@ -24,12 +27,14 @@ export function parseOption(o: string): number | null {
     .replace(/−/g, '-')
     .trim()
   s = s.replace(/^[a-zA-Z]\s*=\s*/, '') // "x = 4"
-  s = s.replace(/\s*(%|[a-zA-ZáéíóúñÁÉÍÓÚ.]+\.?)(\s+[a-zA-ZáéíóúñÁÉÍÓÚ.]+)*$/, '') // unidades al final
-  const frac = /^(-?\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/.exec(s)
-  if (frac) return Number(frac[1]) / Number(frac[2])
-  const mixed = /^(\d+)\s+(\d+)\/(\d+)$/.exec(s)
-  if (mixed) return Number(mixed[1]) + Number(mixed[2]) / Number(mixed[3])
-  if (/^-?\d+(\.\d+)?$/.test(s)) return Number(s)
+  s = s.replace(/\s*[a-zA-ZáéíóúñÁÉÍÓÚ°%][^\d]*$/, '') // unidades al final ("cm", "km/h", "°", "%")
+  const num = '(-?\\d+(?:\\.\\d+)?)'
+  let m: RegExpExecArray | null
+  if ((m = new RegExp(`^${num}\\s*/\\s*${num}$`).exec(s))) return Number(m[1]) / Number(m[2])
+  if ((m = /^(\d+)\s+(\d+)\/(\d+)$/.exec(s))) return Number(m[1]) + Number(m[2]) / Number(m[3])
+  if ((m = new RegExp(`^${num}?\\s*π$`).exec(s))) return (m[1] ? Number(m[1]) : 1) * Math.PI
+  if ((m = new RegExp(`^${num}?\\s*√\\s*${num}$`).exec(s))) return (m[1] ? Number(m[1]) : 1) * Math.sqrt(Number(m[2]))
+  if (new RegExp(`^${num}$`).test(s)) return Number(s)
   return null
 }
 

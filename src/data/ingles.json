@@ -1,1 +1,527 @@
-[]
+[
+  {
+    "id": "eng-ten-001",
+    "section": "ingles",
+    "topic": "verb tenses",
+    "difficulty": 1,
+    "prompt": "She ____ to school every day.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "answer": 1,
+    "explanation": "Present simple, third person singular (she) → verb + **-s**: **goes**. «Every day» indicates a habit.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-ten-002",
+    "section": "ingles",
+    "topic": "verb tenses",
+    "difficulty": 1,
+    "prompt": "Yesterday I ____ a great movie.",
+    "options": [
+      "see",
+      "have seen",
+      "saw",
+      "seen"
+    ],
+    "answer": 2,
+    "explanation": "«Yesterday» is a finished past time → **past simple**: saw. Present perfect (have seen) cannot be used with a specific past time.",
+    "tip": "Yesterday, last week, in 2019, ago → past simple.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-ten-003",
+    "section": "ingles",
+    "topic": "verb tenses",
+    "difficulty": 2,
+    "prompt": "I ____ here since 2020.",
+    "options": [
+      "live",
+      "am living",
+      "lived",
+      "have lived"
+    ],
+    "answer": 3,
+    "explanation": "An action that started in the past and continues now, with **since** → present perfect: **have lived** (or have been living).",
+    "tip": "Since + point in time / for + period of time → present perfect.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-ten-004",
+    "section": "ingles",
+    "topic": "verb tenses",
+    "difficulty": 2,
+    "prompt": "When I arrived, they ____ dinner.",
+    "options": [
+      "are having",
+      "were having",
+      "have had",
+      "will have"
+    ],
+    "answer": 1,
+    "explanation": "An action in progress at a past moment (when I arrived) → **past continuous**: were having.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-ten-005",
+    "section": "ingles",
+    "topic": "verb tenses",
+    "difficulty": 2,
+    "prompt": "By the time we got to the station, the train ____.",
+    "options": [
+      "has left",
+      "leaves",
+      "had left",
+      "is leaving"
+    ],
+    "answer": 2,
+    "explanation": "An action completed before another past action (we got there) → **past perfect**: had left.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-ten-006",
+    "section": "ingles",
+    "topic": "verb tenses",
+    "difficulty": 3,
+    "prompt": "By next June, I ____ my thesis.",
+    "options": [
+      "finish",
+      "will have finished",
+      "am finishing",
+      "have finished"
+    ],
+    "answer": 1,
+    "explanation": "An action that will be completed before a future point (by next June) → **future perfect**: will have finished.",
+    "tip": "«By + future time» is a strong clue for future perfect.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-ten-007",
+    "section": "ingles",
+    "topic": "verb tenses",
+    "difficulty": 2,
+    "prompt": "I ____ play soccer when I was a child, but now I don't.",
+    "options": [
+      "use to",
+      "used to",
+      "am used to",
+      "was used to"
+    ],
+    "answer": 1,
+    "explanation": "**Used to** + base verb = a past habit that no longer happens. «Be used to» means «estar acostumbrado a».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-con-008",
+    "section": "ingles",
+    "topic": "conditionals",
+    "difficulty": 1,
+    "prompt": "If it rains tomorrow, we ____ at home.",
+    "options": [
+      "would stay",
+      "will stay",
+      "stayed",
+      "would have stayed"
+    ],
+    "answer": 1,
+    "explanation": "First conditional (real future possibility): If + present, **will** + verb.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-con-009",
+    "section": "ingles",
+    "topic": "conditionals",
+    "difficulty": 2,
+    "prompt": "If I ____ rich, I would travel around the world.",
+    "options": [
+      "am",
+      "will be",
+      "were",
+      "had been"
+    ],
+    "answer": 2,
+    "explanation": "Second conditional (hypothetical present): If + past simple, would + verb. With «to be», formal English uses **were** for all persons.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-con-010",
+    "section": "ingles",
+    "topic": "conditionals",
+    "difficulty": 3,
+    "prompt": "If she had studied harder, she ____ last week's exam.",
+    "options": [
+      "would pass",
+      "will pass",
+      "passed",
+      "would have passed"
+    ],
+    "answer": 3,
+    "explanation": "Third conditional (unreal past): If + past perfect, **would have** + participle. The exam was last week, so the result is also in the past.",
+    "tip": "Had + participle in the if-clause → would have + participle in the result.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-con-011",
+    "section": "ingles",
+    "topic": "conditionals",
+    "difficulty": 2,
+    "prompt": "Unless you hurry, you ____ the bus.",
+    "options": [
+      "miss",
+      "will miss",
+      "would miss",
+      "missed"
+    ],
+    "answer": 1,
+    "explanation": "**Unless** = if not. It works like a first conditional: Unless + present, **will** + verb.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pas-012",
+    "section": "ingles",
+    "topic": "passive voice",
+    "difficulty": 1,
+    "prompt": "The Mona Lisa ____ by Leonardo da Vinci.",
+    "options": [
+      "painted",
+      "was painted",
+      "is painting",
+      "has painted"
+    ],
+    "answer": 1,
+    "explanation": "The subject (the Mona Lisa) receives the action and the agent appears with «by» → passive, past: **was painted**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pas-013",
+    "section": "ingles",
+    "topic": "passive voice",
+    "difficulty": 2,
+    "prompt": "English ____ in many countries.",
+    "options": [
+      "speaks",
+      "is speaking",
+      "is spoken",
+      "spoke"
+    ],
+    "answer": 2,
+    "explanation": "General fact in passive voice: am/is/are + past participle → **is spoken**. A language doesn't speak; people speak it.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pas-014",
+    "section": "ingles",
+    "topic": "passive voice",
+    "difficulty": 2,
+    "prompt": "The new bridge ____ next year.",
+    "options": [
+      "will build",
+      "will be built",
+      "is built",
+      "builds"
+    ],
+    "answer": 1,
+    "explanation": "Future passive: will be + past participle → **will be built**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pas-015",
+    "section": "ingles",
+    "topic": "passive voice",
+    "difficulty": 3,
+    "prompt": "By the time the police arrived, the documents ____.",
+    "options": [
+      "had already destroyed",
+      "were already destroying",
+      "had already been destroyed",
+      "have already been destroyed"
+    ],
+    "answer": 2,
+    "explanation": "Past perfect passive: had been + participle → **had already been destroyed**. The documents didn't destroy anything; something was done to them.",
+    "tip": "Passive = form of «be» + past participle, in the tense you need.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pre-016",
+    "section": "ingles",
+    "topic": "prepositions",
+    "difficulty": 1,
+    "prompt": "The meeting is ____ Monday.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+    ],
+    "answer": 2,
+    "explanation": "Days and dates take **on**: on Monday, on May 5th.",
+    "tip": "AT + time (at 5 pm) · ON + day/date · IN + month/year/season.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pre-017",
+    "section": "ingles",
+    "topic": "prepositions",
+    "difficulty": 1,
+    "prompt": "I was born ____ 1995.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "answer": 1,
+    "explanation": "Years, months and seasons take **in**: in 1995, in July.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pre-018",
+    "section": "ingles",
+    "topic": "prepositions",
+    "difficulty": 2,
+    "prompt": "She is very good ____ math.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "answer": 2,
+    "explanation": "The fixed expression is **good at** something.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-pre-019",
+    "section": "ingles",
+    "topic": "prepositions",
+    "difficulty": 2,
+    "prompt": "Whether we go or not depends ____ the weather.",
+    "options": [
+      "of",
+      "on",
+      "from",
+      "in"
+    ],
+    "answer": 1,
+    "explanation": "The verb «depend» takes **on**: depend on. A common mistake for Spanish speakers is «depend of» (from «depender de»).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-phr-020",
+    "section": "ingles",
+    "topic": "phrasal verbs",
+    "difficulty": 2,
+    "prompt": "Please ____ your coat; it's warm inside.",
+    "options": [
+      "put on",
+      "take on",
+      "take off",
+      "take up"
+    ],
+    "answer": 2,
+    "explanation": "**Take off** = quitarse (ropa). Put on = ponerse; take on = asumir; take up = empezar un pasatiempo.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-phr-021",
+    "section": "ingles",
+    "topic": "phrasal verbs",
+    "difficulty": 2,
+    "prompt": "I'm looking ____ to seeing you next week.",
+    "options": [
+      "after",
+      "forward",
+      "for",
+      "up"
+    ],
+    "answer": 1,
+    "explanation": "**Look forward to** + -ing = esperar con ilusión. Note that «to» is a preposition here, so it's followed by -ing (seeing).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-phr-022",
+    "section": "ingles",
+    "topic": "phrasal verbs",
+    "difficulty": 2,
+    "prompt": "We ran ____ milk, so I went to the store.",
+    "options": [
+      "into",
+      "out of",
+      "over",
+      "away from"
+    ],
+    "answer": 1,
+    "explanation": "**Run out of** = quedarse sin algo. Run into = encontrarse con alguien por casualidad.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-phr-023",
+    "section": "ingles",
+    "topic": "phrasal verbs",
+    "difficulty": 3,
+    "prompt": "The meeting was ____ because the manager was sick.",
+    "options": [
+      "called up",
+      "called off",
+      "put on",
+      "turned up"
+    ],
+    "answer": 1,
+    "explanation": "**Call off** = cancelar. Call up = llamar por teléfono; turn up = aparecer.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-024",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 1,
+    "prompt": "According to the text, why were some remote workers more productive?",
+    "passage": "Remote work was once considered a privilege for a few employees. After 2020, however, millions of people started working from home, and many companies discovered that productivity did not decrease as they had feared. In fact, some studies reported that employees who worked remotely were slightly more productive, mainly because they no longer lost time commuting.\n\nNevertheless, remote work is not perfect. Many workers report feeling isolated, and managers often find it harder to build team culture through a screen. For this reason, a growing number of organizations have adopted a *hybrid* model, in which employees spend some days in the office and the rest at home.",
+    "options": [
+      "They worked longer hours.",
+      "They no longer lost time commuting.",
+      "Their managers supervised them more.",
+      "They worked in a hybrid model."
+    ],
+    "answer": 1,
+    "explanation": "The text says they were more productive «mainly because **they no longer lost time commuting**».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-025",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 2,
+    "prompt": "What was the companies' initial fear about remote work?",
+    "passage": "Remote work was once considered a privilege for a few employees. After 2020, however, millions of people started working from home, and many companies discovered that productivity did not decrease as they had feared. In fact, some studies reported that employees who worked remotely were slightly more productive, mainly because they no longer lost time commuting.\n\nNevertheless, remote work is not perfect. Many workers report feeling isolated, and managers often find it harder to build team culture through a screen. For this reason, a growing number of organizations have adopted a *hybrid* model, in which employees spend some days in the office and the rest at home.",
+    "options": [
+      "That employees would feel isolated.",
+      "That productivity would decrease.",
+      "That offices would be too expensive.",
+      "That workers would quit."
+    ],
+    "answer": 1,
+    "explanation": "«Many companies discovered that productivity did not decrease **as they had feared**» → they feared **productivity would decrease**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-026",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 2,
+    "prompt": "The word «Nevertheless» in the second paragraph introduces:",
+    "passage": "Remote work was once considered a privilege for a few employees. After 2020, however, millions of people started working from home, and many companies discovered that productivity did not decrease as they had feared. In fact, some studies reported that employees who worked remotely were slightly more productive, mainly because they no longer lost time commuting.\n\nNevertheless, remote work is not perfect. Many workers report feeling isolated, and managers often find it harder to build team culture through a screen. For this reason, a growing number of organizations have adopted a *hybrid* model, in which employees spend some days in the office and the rest at home.",
+    "options": [
+      "an example",
+      "a contrast",
+      "a conclusion",
+      "a definition"
+    ],
+    "answer": 1,
+    "explanation": "**Nevertheless** (= sin embargo) introduces a **contrast**: after the benefits, the text presents the problems of remote work.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-027",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 3,
+    "prompt": "What can be inferred about the hybrid model?",
+    "passage": "Remote work was once considered a privilege for a few employees. After 2020, however, millions of people started working from home, and many companies discovered that productivity did not decrease as they had feared. In fact, some studies reported that employees who worked remotely were slightly more productive, mainly because they no longer lost time commuting.\n\nNevertheless, remote work is not perfect. Many workers report feeling isolated, and managers often find it harder to build team culture through a screen. For this reason, a growing number of organizations have adopted a *hybrid* model, in which employees spend some days in the office and the rest at home.",
+    "options": [
+      "It eliminates the need for offices.",
+      "It tries to combine the benefits of remote work with those of in-person work.",
+      "It was the most common model before 2020.",
+      "It increases commuting time for everybody."
+    ],
+    "answer": 1,
+    "explanation": "Hybrid work appears as a response («for this reason») to isolation and weak team culture, while keeping days at home: it **combines both**.",
+    "tip": "Inference questions: the answer is not written literally, but it must be supported by the text.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-028",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 1,
+    "prompt": "According to the text, what proportion of the crops we eat is pollinated by bees?",
+    "passage": "Bees are responsible for pollinating about one third of the crops we eat. Without them, foods such as almonds, apples and coffee would become scarce and expensive. Unfortunately, bee populations have been declining for several decades. Scientists point to a combination of causes: pesticides, loss of habitat, diseases and climate change.\n\nSome cities are trying to help by planting native flowers in parks and allowing residents to keep beehives on rooftops. Although these efforts are small, researchers believe they can make a real difference if they are adopted widely.",
+    "options": [
+      "About one quarter",
+      "About one third",
+      "About half",
+      "Almost all"
+    ],
+    "answer": 1,
+    "explanation": "«Bees are responsible for pollinating **about one third** of the crops we eat.»",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-029",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 2,
+    "prompt": "Which of the following is NOT mentioned as a cause of bee decline?",
+    "passage": "Bees are responsible for pollinating about one third of the crops we eat. Without them, foods such as almonds, apples and coffee would become scarce and expensive. Unfortunately, bee populations have been declining for several decades. Scientists point to a combination of causes: pesticides, loss of habitat, diseases and climate change.\n\nSome cities are trying to help by planting native flowers in parks and allowing residents to keep beehives on rooftops. Although these efforts are small, researchers believe they can make a real difference if they are adopted widely.",
+    "options": [
+      "Pesticides",
+      "Loss of habitat",
+      "Air pollution",
+      "Climate change"
+    ],
+    "answer": 2,
+    "explanation": "The text lists pesticides, loss of habitat, diseases and climate change. **Air pollution** is not mentioned.",
+    "tip": "For NOT/EXCEPT questions, cross out each option you find in the text.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-030",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 3,
+    "prompt": "What is the researchers' opinion about the cities' efforts?",
+    "passage": "Bees are responsible for pollinating about one third of the crops we eat. Without them, foods such as almonds, apples and coffee would become scarce and expensive. Unfortunately, bee populations have been declining for several decades. Scientists point to a combination of causes: pesticides, loss of habitat, diseases and climate change.\n\nSome cities are trying to help by planting native flowers in parks and allowing residents to keep beehives on rooftops. Although these efforts are small, researchers believe they can make a real difference if they are adopted widely.",
+    "options": [
+      "They are useless because they are small.",
+      "They could make a real difference if many cities adopt them.",
+      "They are more important than reducing pesticides.",
+      "They have already stopped the decline."
+    ],
+    "answer": 1,
+    "explanation": "«Although these efforts are small, researchers believe they **can make a real difference if they are adopted widely**.»",
+    "source": "generada",
+    "verified": true
+  }
+]
