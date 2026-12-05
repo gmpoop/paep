@@ -29,3 +29,9 @@ Requiere Node ≥ 22.18 (los scripts `.ts` corren directo con Node).
 - **Material oficial**: ponlo en `material/` y marca las preguntas extraídas con `"source": "material-oficial: <archivo>, p. X"`.
 
 Una pregunta sale del repaso al contestarla bien 2 veces seguidas. El progreso vive en `localStorage`; en Ajustes puedes exportarlo/importarlo como JSON.
+
+## Usar desde el celular (GitHub Pages)
+
+Cada push a `main` publica la app en `https://gmpoop.github.io/paep/` (workflow `.github/workflows/pages.yml`).
+Una sola vez: **Settings → Pages → Source: GitHub Actions**. En el celular, ábrela y usa "Agregar a pantalla de inicio" para instalarla; funciona sin conexión después de la primera visita.
+El progreso se guarda en cada dispositivo por separado; para pasarlo entre la compu y el celular usa Exportar/Importar en Ajustes.
