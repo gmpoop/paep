@@ -1,0 +1,598 @@
+[
+  {
+    "id": "verb-ana-001",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 1,
+    "prompt": "**PEZ** es a **AGUA** como **AVE** es a:",
+    "options": [
+      "nido",
+      "aire",
+      "pluma",
+      "vuelo",
+      "árbol"
+    ],
+    "answer": 1,
+    "explanation": "Relación: animal → medio en el que se desplaza. El pez se mueve en el agua; el ave, en el **aire**. El nido y el árbol son lugares donde vive, no el medio por el que se desplaza.",
+    "tip": "Formula la relación en una oración («el pez se mueve en el agua») y pruébala con cada opción.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ana-002",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 1,
+    "prompt": "**ZAPATERO** es a **ZAPATOS** como **PANADERO** es a:",
+    "options": [
+      "harina",
+      "horno",
+      "pan",
+      "panadería",
+      "levadura"
+    ],
+    "answer": 2,
+    "explanation": "Relación: oficio → producto que elabora. El panadero hace **pan**. Harina y levadura son materia prima; horno es herramienta; panadería, el lugar.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ana-003",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 2,
+    "prompt": "**CAPÍTULO : LIBRO** ::",
+    "options": [
+      "autor : novela",
+      "estrofa : poema",
+      "página : tinta",
+      "lector : biblioteca",
+      "título : portada"
+    ],
+    "answer": 1,
+    "explanation": "Relación: parte → todo (un libro se divide en capítulos). Un poema se divide en **estrofas**. «Título : portada» indica ubicación, no división del todo.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ana-004",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 2,
+    "prompt": "**TERMÓMETRO : TEMPERATURA** ::",
+    "options": [
+      "reloj : minutero",
+      "barómetro : presión",
+      "regla : madera",
+      "balanza : pesas",
+      "brújula : mapa"
+    ],
+    "answer": 1,
+    "explanation": "Relación: instrumento → magnitud que mide. El **barómetro mide la presión** atmosférica. La balanza mide masa, no «pesas»; el minutero es parte del reloj.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ana-005",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 2,
+    "prompt": "**LUSTRAR : BRILLO** ::",
+    "options": [
+      "cortar : tijera",
+      "afilar : filo",
+      "pintar : pared",
+      "lavar : jabón",
+      "barrer : escoba"
+    ],
+    "answer": 1,
+    "explanation": "Relación: acción → cualidad que produce. Lustrar da brillo; **afilar da filo**. Las demás relacionan acción con herramienta, objeto o insumo.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ana-006",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 3,
+    "prompt": "**AVARO : GENEROSIDAD** ::",
+    "options": [
+      "sabio : conocimiento",
+      "cobarde : valentía",
+      "rico : dinero",
+      "tímido : vergüenza",
+      "atleta : fuerza"
+    ],
+    "answer": 1,
+    "explanation": "Relación: persona → cualidad de la que carece. Al avaro le falta generosidad; al **cobarde le falta valentía**. En las demás, la persona *posee* la cualidad (relación inversa).",
+    "tip": "Cuidado con opciones que tienen la relación invertida: son el distractor favorito.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ana-007",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 2,
+    "prompt": "**ÁRBOL : BOSQUE** ::",
+    "options": [
+      "abeja : miel",
+      "oveja : rebaño",
+      "lobo : aullido",
+      "pez : río",
+      "vaca : leche"
+    ],
+    "answer": 1,
+    "explanation": "Relación: individuo → conjunto. Muchos árboles forman un bosque; muchas **ovejas forman un rebaño**. «Pez : río» es animal y hábitat.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ana-008",
+    "section": "verbal",
+    "topic": "analogías",
+    "difficulty": 3,
+    "prompt": "**PRÓLOGO : EPÍLOGO** ::",
+    "options": [
+      "capítulo : libro",
+      "aurora : ocaso",
+      "autor : lector",
+      "verano : invierno",
+      "índice : página"
+    ],
+    "answer": 1,
+    "explanation": "Relación: inicio → final de una misma unidad. El prólogo abre un libro y el epílogo lo cierra; la **aurora** abre el día y el **ocaso** lo cierra. Verano e invierno son opuestos, pero no inicio y fin de algo.",
+    "tip": "Si dos opciones parecen válidas, precisa más la relación («inicio y fin de lo mismo»).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ant-009",
+    "section": "verbal",
+    "topic": "antónimos",
+    "difficulty": 1,
+    "prompt": "Elige el antónimo de **ESCASO**:",
+    "options": [
+      "poco",
+      "abundante",
+      "raro",
+      "limitado",
+      "exiguo"
+    ],
+    "answer": 1,
+    "explanation": "Escaso = insuficiente, poco. Su opuesto es **abundante**. Poco, limitado y exiguo son sinónimos.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ant-010",
+    "section": "verbal",
+    "topic": "antónimos",
+    "difficulty": 2,
+    "prompt": "Elige el antónimo de **EFÍMERO**:",
+    "options": [
+      "fugaz",
+      "breve",
+      "perdurable",
+      "pasajero",
+      "precario"
+    ],
+    "answer": 2,
+    "explanation": "Efímero = que dura poco. Antónimo: **perdurable**. Fugaz, breve y pasajero son sinónimos.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ant-011",
+    "section": "verbal",
+    "topic": "antónimos",
+    "difficulty": 2,
+    "prompt": "Elige el antónimo de **LOCUAZ**:",
+    "options": [
+      "hablador",
+      "elocuente",
+      "taciturno",
+      "vivaz",
+      "lúcido"
+    ],
+    "answer": 2,
+    "explanation": "Locuaz = que habla mucho. **Taciturno** = callado, silencioso. Hablador es sinónimo; elocuente se refiere a hablar bien, no mucho.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ant-012",
+    "section": "verbal",
+    "topic": "antónimos",
+    "difficulty": 2,
+    "prompt": "Elige el antónimo de **ACÉRRIMO** (como en «un acérrimo defensor»):",
+    "options": [
+      "tenaz",
+      "feroz",
+      "tibio",
+      "agrio",
+      "fiel"
+    ],
+    "answer": 2,
+    "explanation": "Acérrimo = muy vigoroso, intransigente, apasionado. Lo opuesto es **tibio** (indiferente, poco apasionado). Tenaz y feroz se acercan a sinónimos.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ant-013",
+    "section": "verbal",
+    "topic": "antónimos",
+    "difficulty": 3,
+    "prompt": "Elige el antónimo de **PRÓDIGO**:",
+    "options": [
+      "generoso",
+      "derrochador",
+      "tacaño",
+      "talentoso",
+      "ilustre"
+    ],
+    "answer": 2,
+    "explanation": "Pródigo = que gasta sin medida o da con generosidad. Antónimo: **tacaño**. Generoso y derrochador son sinónimos (cuidado: el distractor más tentador es el sinónimo).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ant-014",
+    "section": "verbal",
+    "topic": "antónimos",
+    "difficulty": 1,
+    "prompt": "Elige el antónimo de **DIURNO**:",
+    "options": [
+      "matutino",
+      "cotidiano",
+      "nocturno",
+      "diario",
+      "vespertino"
+    ],
+    "answer": 2,
+    "explanation": "Diurno = del día. Antónimo: **nocturno**. Vespertino es «de la tarde», no lo opuesto al día. Cotidiano y diario significan «de todos los días».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-ant-015",
+    "section": "verbal",
+    "topic": "antónimos",
+    "difficulty": 3,
+    "prompt": "Elige el antónimo de **INOCUO**:",
+    "options": [
+      "inofensivo",
+      "nocivo",
+      "inerte",
+      "inútil",
+      "insípido"
+    ],
+    "answer": 1,
+    "explanation": "Inocuo = que no hace daño. Antónimo: **nocivo** (dañino). Inofensivo es sinónimo.",
+    "tip": "Prefijo in- + nocuo: «no dañino». Descomponer la palabra ayuda.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-com-016",
+    "section": "verbal",
+    "topic": "completar oraciones",
+    "difficulty": 1,
+    "prompt": "El científico fue muy ______ en su experimento: revisó cada dato tres veces antes de publicarlo.",
+    "options": [
+      "descuidado",
+      "meticuloso",
+      "impulsivo",
+      "arbitrario",
+      "negligente"
+    ],
+    "answer": 1,
+    "explanation": "«Revisó cada dato tres veces» describe a alguien cuidadoso y detallista: **meticuloso**. Las demás opciones contradicen esa pista.",
+    "tip": "Busca la pista en la oración (después de los dos puntos suele estar la explicación).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-com-017",
+    "section": "verbal",
+    "topic": "completar oraciones",
+    "difficulty": 2,
+    "prompt": "Aunque el discurso parecía ______, en realidad escondía críticas muy severas al gobierno.",
+    "options": [
+      "agresivo",
+      "inofensivo",
+      "mordaz",
+      "hostil",
+      "polémico"
+    ],
+    "answer": 1,
+    "explanation": "«Aunque» marca contraste: parecía una cosa pero escondía críticas severas. Debe ser lo opuesto a «crítico»: **inofensivo**. Mordaz, hostil o agresivo no generarían contraste.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-com-018",
+    "section": "verbal",
+    "topic": "completar oraciones",
+    "difficulty": 2,
+    "prompt": "La propuesta fue ______ por el comité porque carecía de ______ financiero.",
+    "options": [
+      "aprobada – sustento",
+      "rechazada – sustento",
+      "rechazada – déficit",
+      "elogiada – respaldo",
+      "aceptada – rigor"
+    ],
+    "answer": 1,
+    "explanation": "«Porque carecía de…» explica una consecuencia negativa → **rechazada**. Lo que le faltaba debía ser algo positivo → **sustento**. «Carecer de déficit» sería bueno, no motivo de rechazo.",
+    "tip": "En oraciones con dos espacios, descarta opciones con la primera palabra incorrecta y luego revisa la segunda.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-com-019",
+    "section": "verbal",
+    "topic": "completar oraciones",
+    "difficulty": 2,
+    "prompt": "Sus argumentos eran tan ______ que nadie pudo refutarlos.",
+    "options": [
+      "endebles",
+      "ambiguos",
+      "contundentes",
+      "superfluos",
+      "triviales"
+    ],
+    "answer": 2,
+    "explanation": "Si nadie pudo refutarlos, eran sólidos y convincentes: **contundentes**. Endebles y ambiguos facilitarían la refutación.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-com-020",
+    "section": "verbal",
+    "topic": "completar oraciones",
+    "difficulty": 3,
+    "prompt": "Lejos de ______ el conflicto, las declaraciones del vocero lo ______ aún más.",
+    "options": [
+      "avivar – calmaron",
+      "apaciguar – avivaron",
+      "resolver – solucionaron",
+      "agravar – intensificaron",
+      "ignorar – olvidaron"
+    ],
+    "answer": 1,
+    "explanation": "«Lejos de X, hizo lo contrario»: se esperaba **apaciguar** y en realidad lo **avivaron** «aún más». En «agravar – intensificaron» no hay contraste, y «avivar – calmaron» no concuerda con «aún más».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-com-021",
+    "section": "verbal",
+    "topic": "completar oraciones",
+    "difficulty": 1,
+    "prompt": "El atleta estaba ______ después de correr el maratón; apenas podía mantenerse en pie.",
+    "options": [
+      "eufórico",
+      "descansado",
+      "exhausto",
+      "vigoroso",
+      "ileso"
+    ],
+    "answer": 2,
+    "explanation": "«Apenas podía mantenerse en pie» indica cansancio extremo: **exhausto**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-com-022",
+    "section": "verbal",
+    "topic": "completar oraciones",
+    "difficulty": 3,
+    "prompt": "La novela es ______: cada lector la interpreta de una manera distinta.",
+    "options": [
+      "unívoca",
+      "explícita",
+      "ambigua",
+      "literal",
+      "monótona"
+    ],
+    "answer": 2,
+    "explanation": "Si admite varias interpretaciones es **ambigua**. Unívoca significa justo lo contrario (un solo sentido).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-023",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 2,
+    "prompt": "¿Cuál es la idea principal del texto?",
+    "passage": "Durante décadas se pensó que dormir era un estado pasivo en el que el cerebro simplemente «se apagaba». Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información del día. En particular, durante el sueño profundo el hipocampo «reproduce» las experiencias recientes y las transfiere a la corteza, donde se almacenan a largo plazo.\n\nVarios experimentos lo confirman. En uno de ellos, dos grupos aprendieron una lista de palabras; uno durmió ocho horas y el otro permaneció despierto. Al día siguiente, el grupo que durmió recordó cerca de un 40% más de palabras. Sin embargo, los investigadores advierten que no basta con dormir mucho: la calidad del sueño, y no solo su duración, determina cuánto se consolida.",
+    "options": [
+      "El sueño profundo es la única etapa importante del descanso.",
+      "Dormir es un proceso activo que ayuda a consolidar la memoria.",
+      "El hipocampo almacena los recuerdos a largo plazo.",
+      "Quienes duermen ocho horas recuerdan el doble de información.",
+      "Los científicos aún no entienden para qué sirve dormir."
+    ],
+    "answer": 1,
+    "explanation": "El texto refuta la idea del sueño pasivo y explica cómo el cerebro **consolida la memoria** al dormir. La C es falsa (la corteza almacena a largo plazo); la D exagera el dato (40%, no el doble).",
+    "tip": "La idea principal abarca todo el texto; los detalles o exageraciones son distractores.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-024",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 2,
+    "prompt": "Según el texto, ¿dónde se almacenan los recuerdos a largo plazo?",
+    "passage": "Durante décadas se pensó que dormir era un estado pasivo en el que el cerebro simplemente «se apagaba». Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información del día. En particular, durante el sueño profundo el hipocampo «reproduce» las experiencias recientes y las transfiere a la corteza, donde se almacenan a largo plazo.\n\nVarios experimentos lo confirman. En uno de ellos, dos grupos aprendieron una lista de palabras; uno durmió ocho horas y el otro permaneció despierto. Al día siguiente, el grupo que durmió recordó cerca de un 40% más de palabras. Sin embargo, los investigadores advierten que no basta con dormir mucho: la calidad del sueño, y no solo su duración, determina cuánto se consolida.",
+    "options": [
+      "En el hipocampo",
+      "En la corteza",
+      "Durante el sueño ligero",
+      "En la lista de palabras",
+      "En el sueño profundo"
+    ],
+    "answer": 1,
+    "explanation": "El texto dice que el hipocampo «reproduce» las experiencias y las transfiere **a la corteza, donde se almacenan a largo plazo**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-025",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 3,
+    "prompt": "¿Qué se puede inferir del último enunciado del texto?",
+    "passage": "Durante décadas se pensó que dormir era un estado pasivo en el que el cerebro simplemente «se apagaba». Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información del día. En particular, durante el sueño profundo el hipocampo «reproduce» las experiencias recientes y las transfiere a la corteza, donde se almacenan a largo plazo.\n\nVarios experimentos lo confirman. En uno de ellos, dos grupos aprendieron una lista de palabras; uno durmió ocho horas y el otro permaneció despierto. Al día siguiente, el grupo que durmió recordó cerca de un 40% más de palabras. Sin embargo, los investigadores advierten que no basta con dormir mucho: la calidad del sueño, y no solo su duración, determina cuánto se consolida.",
+    "options": [
+      "Dormir más de ocho horas siempre mejora la memoria.",
+      "Una persona que duerme pocas horas pero profundamente no recuerda nada.",
+      "Dormir muchas horas con un sueño de mala calidad puede no ayudar tanto a la memoria.",
+      "La duración del sueño no tiene ningún efecto sobre la memoria.",
+      "El experimento de las palabras fue un error metodológico."
+    ],
+    "answer": 2,
+    "explanation": "El texto dice que **la calidad, y no solo la duración**, determina la consolidación. Por lo tanto, muchas horas de mal sueño pueden no ser suficientes. La D es extrema («ningún efecto»); la A contradice el texto.",
+    "tip": "En inferencias, descarta opciones con palabras absolutas (siempre, nunca, ningún) que el texto no respalda.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-026",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 2,
+    "prompt": "En el texto, la palabra «consolida» puede sustituirse sin cambiar el sentido por:",
+    "passage": "Durante décadas se pensó que dormir era un estado pasivo en el que el cerebro simplemente «se apagaba». Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información del día. En particular, durante el sueño profundo el hipocampo «reproduce» las experiencias recientes y las transfiere a la corteza, donde se almacenan a largo plazo.\n\nVarios experimentos lo confirman. En uno de ellos, dos grupos aprendieron una lista de palabras; uno durmió ocho horas y el otro permaneció despierto. Al día siguiente, el grupo que durmió recordó cerca de un 40% más de palabras. Sin embargo, los investigadores advierten que no basta con dormir mucho: la calidad del sueño, y no solo su duración, determina cuánto se consolida.",
+    "options": [
+      "olvida",
+      "fortalece y fija",
+      "reproduce",
+      "divide",
+      "descubre"
+    ],
+    "answer": 1,
+    "explanation": "Consolidar la memoria = **fortalecerla y fijarla** para que perdure.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-027",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 1,
+    "prompt": "Según el texto, ¿por qué la falta de vegetación contribuye a la isla de calor?",
+    "passage": "Las ciudades suelen registrar temperaturas varios grados más altas que las zonas rurales que las rodean. Este fenómeno, llamado *isla de calor urbana*, se explica porque el asfalto y el concreto absorben la radiación solar durante el día y la liberan lentamente por la noche, mientras que la escasa vegetación reduce la evaporación que normalmente enfría el aire.\n\nEntre las soluciones propuestas destacan los techos verdes: cubiertas con plantas que aíslan los edificios y disminuyen la temperatura superficial. No obstante, sus críticos señalan que su costo inicial es elevado y que requieren mantenimiento constante, por lo que su adopción masiva depende de incentivos públicos.",
+    "options": [
+      "Porque las plantas absorben el asfalto.",
+      "Porque se reduce la evaporación que enfría el aire.",
+      "Porque aumenta la radiación solar.",
+      "Porque los techos verdes son caros.",
+      "Porque el concreto libera humedad."
+    ],
+    "answer": 1,
+    "explanation": "El texto afirma que «la escasa vegetación **reduce la evaporación que normalmente enfría el aire**».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-028",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 2,
+    "prompt": "¿Cuál es la actitud del autor hacia los techos verdes?",
+    "passage": "Las ciudades suelen registrar temperaturas varios grados más altas que las zonas rurales que las rodean. Este fenómeno, llamado *isla de calor urbana*, se explica porque el asfalto y el concreto absorben la radiación solar durante el día y la liberan lentamente por la noche, mientras que la escasa vegetación reduce la evaporación que normalmente enfría el aire.\n\nEntre las soluciones propuestas destacan los techos verdes: cubiertas con plantas que aíslan los edificios y disminuyen la temperatura superficial. No obstante, sus críticos señalan que su costo inicial es elevado y que requieren mantenimiento constante, por lo que su adopción masiva depende de incentivos públicos.",
+    "options": [
+      "Totalmente entusiasta, sin reservas.",
+      "Abiertamente hostil.",
+      "Equilibrada: reconoce beneficios y limitaciones.",
+      "Indiferente: no los evalúa.",
+      "Irónica."
+    ],
+    "answer": 2,
+    "explanation": "Presenta sus ventajas (aíslan, bajan la temperatura) y luego, con «No obstante», sus críticas (costo, mantenimiento). Es una postura **equilibrada**.",
+    "tip": "Conectores como «no obstante» o «sin embargo» suelen marcar el giro que define la postura del autor.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-029",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 3,
+    "prompt": "¿Cuál de las siguientes afirmaciones se desprende del texto?",
+    "passage": "Las ciudades suelen registrar temperaturas varios grados más altas que las zonas rurales que las rodean. Este fenómeno, llamado *isla de calor urbana*, se explica porque el asfalto y el concreto absorben la radiación solar durante el día y la liberan lentamente por la noche, mientras que la escasa vegetación reduce la evaporación que normalmente enfría el aire.\n\nEntre las soluciones propuestas destacan los techos verdes: cubiertas con plantas que aíslan los edificios y disminuyen la temperatura superficial. No obstante, sus críticos señalan que su costo inicial es elevado y que requieren mantenimiento constante, por lo que su adopción masiva depende de incentivos públicos.",
+    "options": [
+      "Los techos verdes eliminan por completo la isla de calor.",
+      "Sin apoyo gubernamental, es poco probable que los techos verdes se generalicen.",
+      "Las zonas rurales son más calurosas de noche que las ciudades.",
+      "El asfalto refleja toda la radiación solar.",
+      "Los techos verdes no requieren mantenimiento."
+    ],
+    "answer": 1,
+    "explanation": "El texto concluye que su adopción masiva «**depende de incentivos públicos**». Las demás contradicen el texto o lo exageran («por completo»).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-030",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 1,
+    "prompt": "Según el texto, ¿para qué usaban los mexicas las semillas de cacao además de preparar bebidas?",
+    "passage": "El cacao fue mucho más que un alimento para los pueblos mesoamericanos. Los mexicas lo consumían como una bebida amarga y espumosa, reservada principalmente a nobles y guerreros, y utilizaban sus semillas como moneda: con unas cuantas se podía adquirir un tomate o un tamal.\n\nCuando los españoles lo llevaron a Europa en el siglo XVI, la bebida fue adaptada al gusto local: se le añadió azúcar y canela y se sirvió caliente. Así, un producto que en su origen tenía un valor ritual y económico se transformó en un artículo de lujo asociado a la vida cortesana.",
+    "options": [
+      "Como medicina",
+      "Como moneda",
+      "Como ofrenda funeraria exclusivamente",
+      "Para endulzar alimentos",
+      "Como alimento para guerreros"
+    ],
+    "answer": 1,
+    "explanation": "El texto dice que usaban sus semillas **como moneda**: «con unas cuantas se podía adquirir un tomate o un tamal».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-031",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 2,
+    "prompt": "¿Qué cambio sufrió el cacao al llegar a Europa?",
+    "passage": "El cacao fue mucho más que un alimento para los pueblos mesoamericanos. Los mexicas lo consumían como una bebida amarga y espumosa, reservada principalmente a nobles y guerreros, y utilizaban sus semillas como moneda: con unas cuantas se podía adquirir un tomate o un tamal.\n\nCuando los españoles lo llevaron a Europa en el siglo XVI, la bebida fue adaptada al gusto local: se le añadió azúcar y canela y se sirvió caliente. Así, un producto que en su origen tenía un valor ritual y económico se transformó en un artículo de lujo asociado a la vida cortesana.",
+    "options": [
+      "Dejó de consumirse como bebida.",
+      "Se adaptó al gusto local con azúcar y canela y se volvió un lujo cortesano.",
+      "Se usó como moneda en las cortes europeas.",
+      "Se reservó para guerreros.",
+      "Se sirvió frío y amargo."
+    ],
+    "answer": 1,
+    "explanation": "El segundo párrafo indica que se le **añadió azúcar y canela**, se sirvió caliente y se convirtió en **artículo de lujo** cortesano.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-lec-032",
+    "section": "verbal",
+    "topic": "comprensión de lectura",
+    "difficulty": 3,
+    "prompt": "¿Qué título expresa mejor el contenido del texto?",
+    "passage": "El cacao fue mucho más que un alimento para los pueblos mesoamericanos. Los mexicas lo consumían como una bebida amarga y espumosa, reservada principalmente a nobles y guerreros, y utilizaban sus semillas como moneda: con unas cuantas se podía adquirir un tomate o un tamal.\n\nCuando los españoles lo llevaron a Europa en el siglo XVI, la bebida fue adaptada al gusto local: se le añadió azúcar y canela y se sirvió caliente. Así, un producto que en su origen tenía un valor ritual y económico se transformó en un artículo de lujo asociado a la vida cortesana.",
+    "options": [
+      "Recetas de chocolate caliente",
+      "El cacao: de bien ritual y moneda a lujo europeo",
+      "La economía mexica",
+      "La conquista de México",
+      "Beneficios del cacao para la salud"
+    ],
+    "answer": 1,
+    "explanation": "El texto recorre el valor ritual y económico del cacao en Mesoamérica y su transformación en lujo en Europa. Los demás títulos son demasiado amplios o no aparecen en el texto.",
+    "tip": "Un buen título cubre todo el texto, ni más ni menos.",
+    "source": "generada",
+    "verified": true
+  }
+]

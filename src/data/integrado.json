@@ -1,0 +1,572 @@
+[
+  {
+    "id": "int-ser-001",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 1,
+    "prompt": "¿Qué número sigue? **2, 5, 8, 11, …**",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Progresión aritmética: se suma 3 cada vez. 11 + 3 = **14**.",
+    "source": "generada",
+    "verified": true,
+    "check": "11+3"
+  },
+  {
+    "id": "int-ser-002",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 1,
+    "prompt": "¿Qué número sigue? **3, 6, 12, 24, …**",
+    "options": [
+      "36",
+      "30",
+      "48",
+      "42",
+      "72"
+    ],
+    "answer": 2,
+    "explanation": "Progresión geométrica: se multiplica por 2. 24 × 2 = **48**.",
+    "source": "generada",
+    "verified": true,
+    "check": "24*2"
+  },
+  {
+    "id": "int-ser-003",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 1,
+    "prompt": "¿Qué número sigue? **1, 4, 9, 16, 25, …**",
+    "options": [
+      "30",
+      "34",
+      "36",
+      "49",
+      "35"
+    ],
+    "answer": 2,
+    "explanation": "Son cuadrados perfectos: 1², 2², 3², 4², 5² → 6² = **36**. (También: diferencias 3, 5, 7, 9, 11.)",
+    "source": "generada",
+    "verified": true,
+    "check": "6**2"
+  },
+  {
+    "id": "int-ser-004",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 2,
+    "prompt": "¿Qué número sigue? **2, 3, 5, 8, 12, 17, …**",
+    "options": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "Las diferencias crecen de uno en uno: +1, +2, +3, +4, +5 → +6. 17 + 6 = **23**.",
+    "tip": "Si no ves el patrón, escribe las diferencias entre términos consecutivos.",
+    "source": "generada",
+    "verified": true,
+    "check": "17+6"
+  },
+  {
+    "id": "int-ser-005",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 2,
+    "prompt": "¿Qué número sigue? **1, 1, 2, 3, 5, 8, …**",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "16",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Sucesión de Fibonacci: cada término es la suma de los dos anteriores. 5 + 8 = **13**.",
+    "source": "generada",
+    "verified": true,
+    "check": "5+8"
+  },
+  {
+    "id": "int-ser-006",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 2,
+    "prompt": "¿Qué número sigue? **1, 2, 6, 24, 120, …**",
+    "options": [
+      "240",
+      "600",
+      "720",
+      "144",
+      "360"
+    ],
+    "answer": 2,
+    "explanation": "Se multiplica por 2, 3, 4, 5… (factoriales). 120 × 6 = **720**.",
+    "source": "generada",
+    "verified": true,
+    "check": "120*6"
+  },
+  {
+    "id": "int-ser-007",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 3,
+    "prompt": "¿Qué número sigue? **2, 6, 3, 9, 6, 18, …**",
+    "options": [
+      "54",
+      "15",
+      "21",
+      "12",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Se alternan dos operaciones: ×3, −3, ×3, −3, ×3 → −3. 18 − 3 = **15**.",
+    "tip": "Si la serie sube y baja, prueba operaciones alternadas.",
+    "source": "generada",
+    "verified": true,
+    "check": "18-3"
+  },
+  {
+    "id": "int-ser-008",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 3,
+    "prompt": "¿Qué número sigue? **4, 7, 13, 25, 49, …**",
+    "options": [
+      "73",
+      "97",
+      "98",
+      "96",
+      "81"
+    ],
+    "answer": 1,
+    "explanation": "Cada término es el anterior × 2 − 1: 4→7→13→25→49→**97**. (Las diferencias 3, 6, 12, 24 se duplican → +48.)",
+    "source": "generada",
+    "verified": true,
+    "check": "49*2-1"
+  },
+  {
+    "id": "int-ser-009",
+    "section": "integrado",
+    "topic": "series numéricas",
+    "difficulty": 2,
+    "prompt": "¿Qué número sigue? **5, 10, 20, 35, 55, …**",
+    "options": [
+      "75",
+      "80",
+      "85",
+      "70",
+      "110"
+    ],
+    "answer": 1,
+    "explanation": "Diferencias: 5, 10, 15, 20 → la siguiente es 25. 55 + 25 = **80**.",
+    "source": "generada",
+    "verified": true,
+    "check": "55+25"
+  },
+  {
+    "id": "int-let-010",
+    "section": "integrado",
+    "topic": "series de letras",
+    "difficulty": 1,
+    "prompt": "¿Qué letra sigue? **A, C, E, G, …**",
+    "options": [
+      "H",
+      "I",
+      "J",
+      "K",
+      "F"
+    ],
+    "answer": 1,
+    "explanation": "Se salta una letra cada vez (A_C_E_G_): sigue la **I**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-let-011",
+    "section": "integrado",
+    "topic": "series de letras",
+    "difficulty": 2,
+    "prompt": "¿Qué letra sigue? **A, B, D, G, …**",
+    "options": [
+      "J",
+      "K",
+      "L",
+      "I",
+      "H"
+    ],
+    "answer": 1,
+    "explanation": "Posiciones: A=1, B=2, D=4, G=7. Diferencias +1, +2, +3 → +4: 7 + 4 = 11 = **K**.",
+    "tip": "Convierte letras a números (A=1, B=2…) y trabaja como serie numérica.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-let-012",
+    "section": "integrado",
+    "topic": "series de letras",
+    "difficulty": 2,
+    "prompt": "Considera el alfabeto **sin la Ñ**. ¿Qué letra sigue? **Z, X, U, Q, …**",
+    "options": [
+      "M",
+      "L",
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": 1,
+    "explanation": "Posiciones: Z=26, X=24, U=21, Q=17. Se resta 2, 3, 4 → ahora 5: 17 − 5 = 12 = **L**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-let-013",
+    "section": "integrado",
+    "topic": "series de letras",
+    "difficulty": 3,
+    "prompt": "¿Qué par sigue? **AZ, BY, CX, …**",
+    "options": [
+      "DV",
+      "DW",
+      "EW",
+      "DX",
+      "CW"
+    ],
+    "answer": 1,
+    "explanation": "La primera letra avanza desde el inicio del alfabeto (A, B, C, **D**) y la segunda retrocede desde el final (Z, Y, X, **W**).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-tab-014",
+    "section": "integrado",
+    "topic": "tablas y gráficas",
+    "difficulty": 1,
+    "prompt": "¿Qué producto tuvo las mayores ventas en el año?",
+    "passage": "Ventas (en unidades) de tres productos por trimestre:\n\n| Producto | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| A | 120 | 150 | 130 | 200 |\n| B | 90 | 110 | 140 | 160 |\n| C | 200 | 180 | 170 | 150 |",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "A y C empatados",
+      "No se puede determinar"
+    ],
+    "answer": 2,
+    "explanation": "Totales anuales: A = 600, B = 500, **C = 700**. Aunque C bajó cada trimestre, empezó muy alto.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-tab-015",
+    "section": "integrado",
+    "topic": "tablas y gráficas",
+    "difficulty": 2,
+    "prompt": "¿Cuál fue el crecimiento porcentual de las ventas de B del T1 al T4 (redondeado a un decimal)?",
+    "passage": "Ventas (en unidades) de tres productos por trimestre:\n\n| Producto | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| A | 120 | 150 | 130 | 200 |\n| B | 90 | 110 | 140 | 160 |\n| C | 200 | 180 | 170 | 150 |",
+    "options": [
+      "70%",
+      "43.8%",
+      "77.8%",
+      "56.3%",
+      "177.8%"
+    ],
+    "answer": 2,
+    "explanation": "(160 − 90) / 90 = 70 / 90 ≈ **77.8%**. 43.8% divide entre 160 (valor final) en vez del inicial; 70% confunde unidades con porcentaje.",
+    "tip": "Cambio porcentual = (final − inicial) / inicial × 100.",
+    "source": "generada",
+    "verified": true,
+    "check": "round((160-90)/90*1000)/10"
+  },
+  {
+    "id": "int-tab-016",
+    "section": "integrado",
+    "topic": "tablas y gráficas",
+    "difficulty": 2,
+    "prompt": "¿En qué trimestre fueron mayores las ventas totales de los tres productos?",
+    "passage": "Ventas (en unidades) de tres productos por trimestre:\n\n| Producto | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| A | 120 | 150 | 130 | 200 |\n| B | 90 | 110 | 140 | 160 |\n| C | 200 | 180 | 170 | 150 |",
+    "options": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T2 y T3 empatados"
+    ],
+    "answer": 3,
+    "explanation": "T1 = 410, T2 = 440, T3 = 440, **T4 = 510**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-tab-017",
+    "section": "integrado",
+    "topic": "tablas y gráficas",
+    "difficulty": 3,
+    "prompt": "¿Qué porcentaje de las ventas anuales del producto A ocurrió en el T4 (redondeado a un decimal)?",
+    "passage": "Ventas (en unidades) de tres productos por trimestre:\n\n| Producto | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| A | 120 | 150 | 130 | 200 |\n| B | 90 | 110 | 140 | 160 |\n| C | 200 | 180 | 170 | 150 |",
+    "options": [
+      "25%",
+      "33.3%",
+      "20%",
+      "40%",
+      "30%"
+    ],
+    "answer": 1,
+    "explanation": "Ventas anuales de A = 600; en T4 vendió 200. 200 / 600 ≈ **33.3%**.",
+    "source": "generada",
+    "verified": true,
+    "check": "round(200/600*1000)/10"
+  },
+  {
+    "id": "int-gra-018",
+    "section": "integrado",
+    "topic": "tablas y gráficas",
+    "difficulty": 2,
+    "prompt": "¿Qué carrera tuvo el mayor crecimiento porcentual de 2024 a 2025?",
+    "passage": "La tabla resume una gráfica de barras con el número de alumnos inscritos por carrera:\n\n| Carrera | 2024 | 2025 |\n|---|---|---|\n| Ingeniería | 250 | 300 |\n| Medicina | 180 | 171 |\n| Derecho | 120 | 150 |\n| Arquitectura | 50 | 60 |",
+    "options": [
+      "Ingeniería",
+      "Medicina",
+      "Derecho",
+      "Arquitectura",
+      "Ingeniería y Arquitectura empatadas"
+    ],
+    "answer": 2,
+    "explanation": "Ingeniería +50/250 = 20%; Medicina −5%; **Derecho +30/120 = 25%**; Arquitectura +10/50 = 20%. Ingeniería creció más en número absoluto (50), pero no en porcentaje.",
+    "tip": "Distingue crecimiento absoluto (diferencia) de crecimiento porcentual (diferencia / valor inicial).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-gra-019",
+    "section": "integrado",
+    "topic": "tablas y gráficas",
+    "difficulty": 3,
+    "prompt": "En 2025, ¿qué porcentaje del total de alumnos estaba en Medicina (redondeado a un decimal)?",
+    "passage": "La tabla resume una gráfica de barras con el número de alumnos inscritos por carrera:\n\n| Carrera | 2024 | 2025 |\n|---|---|---|\n| Ingeniería | 250 | 300 |\n| Medicina | 180 | 171 |\n| Derecho | 120 | 150 |\n| Arquitectura | 50 | 60 |",
+    "options": [
+      "30%",
+      "25.1%",
+      "28.5%",
+      "20.4%",
+      "22.6%"
+    ],
+    "answer": 1,
+    "explanation": "Total 2025 = 300 + 171 + 150 + 60 = 681. 171 / 681 ≈ **25.1%**. 28.5% divide entre 600 (total de 2024).",
+    "source": "generada",
+    "verified": true,
+    "check": "round(171/681*1000)/10"
+  },
+  {
+    "id": "int-gra-020",
+    "section": "integrado",
+    "topic": "tablas y gráficas",
+    "difficulty": 1,
+    "prompt": "¿Cuántos alumnos más hubo en total en 2025 que en 2024?",
+    "passage": "La tabla resume una gráfica de barras con el número de alumnos inscritos por carrera:\n\n| Carrera | 2024 | 2025 |\n|---|---|---|\n| Ingeniería | 250 | 300 |\n| Medicina | 180 | 171 |\n| Derecho | 120 | 150 |\n| Arquitectura | 50 | 60 |",
+    "options": [
+      "60",
+      "81",
+      "90",
+      "71",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "Total 2024 = 600; total 2025 = 681. Diferencia = **81**.",
+    "source": "generada",
+    "verified": true,
+    "check": "681-600"
+  },
+  {
+    "id": "int-log-021",
+    "section": "integrado",
+    "topic": "silogismos y lógica",
+    "difficulty": 1,
+    "prompt": "Todos los mamíferos son vertebrados. Todos los perros son mamíferos. Por lo tanto:",
+    "options": [
+      "Todos los vertebrados son perros.",
+      "Algunos perros no son vertebrados.",
+      "Todos los perros son vertebrados.",
+      "Ningún mamífero es perro.",
+      "Todos los vertebrados son mamíferos."
+    ],
+    "answer": 2,
+    "explanation": "Perros ⊂ mamíferos ⊂ vertebrados, así que **todos los perros son vertebrados**. Las inclusiones no se pueden invertir (A y E).",
+    "tip": "Dibuja diagramas de Venn: círculos dentro de círculos.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-log-022",
+    "section": "integrado",
+    "topic": "silogismos y lógica",
+    "difficulty": 2,
+    "prompt": "Algunos A son B. Todos los B son C. ¿Qué se concluye con certeza?",
+    "options": [
+      "Todos los A son C.",
+      "Algunos A son C.",
+      "Ningún A es C.",
+      "Todos los C son A.",
+      "Algunos C no son B."
+    ],
+    "answer": 1,
+    "explanation": "Los A que son B también son C (porque todo B es C). Por lo tanto **algunos A son C**. No sabemos nada de los A que no son B, así que «todos los A son C» no es seguro.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-log-023",
+    "section": "integrado",
+    "topic": "silogismos y lógica",
+    "difficulty": 2,
+    "prompt": "Ningún pez es mamífero. Algunos animales acuáticos son peces. Por lo tanto:",
+    "options": [
+      "Ningún animal acuático es mamífero.",
+      "Algunos animales acuáticos no son mamíferos.",
+      "Todos los animales acuáticos son peces.",
+      "Algunos mamíferos son peces.",
+      "Ningún mamífero es acuático."
+    ],
+    "answer": 1,
+    "explanation": "Los animales acuáticos que son peces no son mamíferos → **algunos animales acuáticos no son mamíferos**. La A es falsa en el mundo real (ballenas) y tampoco se deduce.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-log-024",
+    "section": "integrado",
+    "topic": "silogismos y lógica",
+    "difficulty": 3,
+    "prompt": "Si llueve, el partido se cancela. El partido **no** se canceló. ¿Qué se concluye?",
+    "options": [
+      "Llovió.",
+      "No llovió.",
+      "Quizá llovió.",
+      "El partido se jugó bajo la lluvia.",
+      "No se puede concluir nada."
+    ],
+    "answer": 1,
+    "explanation": "Modus tollens: si p → q y no q, entonces no p. Como no se canceló, **no llovió**.",
+    "tip": "Si p → q: de «no q» se concluye «no p»; pero de «q» NO se concluye «p».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-log-025",
+    "section": "integrado",
+    "topic": "silogismos y lógica",
+    "difficulty": 3,
+    "prompt": "Si estudio, apruebo. Aprobé. ¿Qué se puede concluir?",
+    "options": [
+      "Que estudié.",
+      "Que no estudié.",
+      "Nada con certeza sobre si estudié.",
+      "Que aprobé porque estudié.",
+      "Que si no estudio, repruebo."
+    ],
+    "answer": 2,
+    "explanation": "Es la falacia de afirmar el consecuente: aprobar pudo deberse a otra causa. **No se puede concluir** que estudié. La E es la falacia de negar el antecedente.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-log-026",
+    "section": "integrado",
+    "topic": "silogismos y lógica",
+    "difficulty": 2,
+    "prompt": "¿Cuál es la negación de «Todos los alumnos aprobaron»?",
+    "options": [
+      "Ningún alumno aprobó.",
+      "Al menos un alumno no aprobó.",
+      "Todos los alumnos reprobaron.",
+      "Algunos alumnos aprobaron.",
+      "La mayoría reprobó."
+    ],
+    "answer": 1,
+    "explanation": "Negar «todos son P» es decir que **al menos uno no es P**. «Ningún alumno aprobó» es una afirmación más fuerte, no la negación.",
+    "tip": "¬(todos P) = algunos no P;  ¬(algunos P) = ninguno P.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-ord-027",
+    "section": "integrado",
+    "topic": "razonamiento lógico",
+    "difficulty": 2,
+    "prompt": "Ana es más alta que Beto. Carla es más baja que Beto. Diego es más alto que Ana. ¿Quién es el más bajo?",
+    "options": [
+      "Ana",
+      "Beto",
+      "Carla",
+      "Diego",
+      "No se puede saber"
+    ],
+    "answer": 2,
+    "explanation": "Orden de alto a bajo: Diego > Ana > Beto > Carla. La más baja es **Carla**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-ord-028",
+    "section": "integrado",
+    "topic": "razonamiento lógico",
+    "difficulty": 3,
+    "prompt": "Cinco personas están en una fila (posiciones 1 a 5, de izquierda a derecha). Luis está en medio. Marta está inmediatamente a la izquierda de Luis. Pedro está en el extremo derecho. Sofía no está junto a Pedro. La quinta persona es Raúl. ¿Quién está en la posición 4?",
+    "options": [
+      "Sofía",
+      "Raúl",
+      "Pedro",
+      "Marta",
+      "No se puede determinar"
+    ],
+    "answer": 1,
+    "explanation": "Luis = 3, Marta = 2, Pedro = 5. Quedan 1 y 4 para Sofía y Raúl. Sofía no puede estar en 4 (junto a Pedro), así que Sofía = 1 y **Raúl = 4**.",
+    "tip": "Dibuja las posiciones y coloca primero los datos fijos.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-ord-029",
+    "section": "integrado",
+    "topic": "razonamiento lógico",
+    "difficulty": 2,
+    "prompt": "Si hoy es miércoles, ¿qué día de la semana será dentro de 100 días?",
+    "options": [
+      "Jueves",
+      "Viernes",
+      "Sábado",
+      "Miércoles",
+      "Lunes"
+    ],
+    "answer": 1,
+    "explanation": "100 = 14 × 7 + 2. Tras 14 semanas completas vuelve a ser miércoles; 2 días después es **viernes**.",
+    "tip": "Usa el residuo de dividir entre 7.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-cod-030",
+    "section": "integrado",
+    "topic": "razonamiento lógico",
+    "difficulty": 2,
+    "prompt": "En un código, CASA se escribe DBTB. ¿Cómo se escribe PERRO?",
+    "options": [
+      "QFTTP",
+      "QFSSP",
+      "OFQQN",
+      "QESSP",
+      "PFSSQ"
+    ],
+    "answer": 1,
+    "explanation": "Cada letra se sustituye por la siguiente del alfabeto: C→D, A→B, S→T. Entonces P→Q, E→F, R→S, R→S, O→P = **QFSSP**.",
+    "source": "generada",
+    "verified": true
+  }
+]
