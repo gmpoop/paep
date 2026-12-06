@@ -25,5 +25,11 @@ export const PRACTICE_ROUND = 20
 /** Segundos tras los cuales el cronómetro se pone ámbar. */
 export const SLOW_SECONDS = 90
 
+/** Fecha del examen (YYYY-MM-DD); se puede cambiar en Ajustes. */
+export const EXAM_DATE = '2026-12-10'
+
+/** Aciertos seguidos para que una pregunta salga del repaso. */
+export const REVIEW_STREAK = 2
+
 /** Meta diaria de preguntas por defecto. */
 export const DEFAULT_DAILY_GOAL = 40

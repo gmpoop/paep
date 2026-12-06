@@ -9,7 +9,10 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "validate": "node scripts/validate.ts && node scripts/verify-math.ts",
-    "verify-math": "node scripts/verify-math.ts"
+    "verify-math": "node scripts/verify-math.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "check": "npm run validate && npm test && npm run lint && tsc -b"
   },
   "dependencies": {
     "marked": "^18.4.0",
@@ -25,7 +28,8 @@
     "oxlint": "^1.94.0",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22.18"
