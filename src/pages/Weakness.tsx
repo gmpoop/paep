@@ -43,7 +43,7 @@ export function Weakness() {
                 href={href('practica', { section: r.section, topic: r.topic })}
                 className="shrink-0 rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white"
               >
-                Practicar este tema
+                Practicar
               </a>
             </div>
           )
