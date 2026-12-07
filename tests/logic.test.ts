@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest'
 import { normalize, emptyState } from '../src/lib/storage'
 import { reducer } from '../src/lib/reducer'
 import { dailySeries, daysUntil, overall, streak } from '../src/lib/stats'
-import { groupPassages, practiceQueue } from '../src/lib/selector'
+import { blockPool, groupPassages, practiceQueue, simulacroBlock } from '../src/lib/selector'
+import { SIMULACRO } from '../src/config/exam'
 import { todayPlan } from '../src/lib/plan'
 import { ALL_QUESTIONS, QUESTION_BY_ID } from '../src/data'
 import type { Attempt } from '../src/types'
@@ -147,5 +148,20 @@ describe('plan de hoy', () => {
     const plan = todayPlan(s, ALL_QUESTIONS, QUESTION_BY_ID)
     expect(plan[0].id).toBe('review')
     expect(plan.length).toBeLessThanOrEqual(3)
+  })
+})
+
+describe('simulacro (estructura oficial PAEP-AD)', () => {
+  it('tiene 9 bloques con 110 preguntas en total', () => {
+    expect(SIMULACRO).toHaveLength(9)
+    expect(SIMULACRO.reduce((n, b) => n + b.questions, 0)).toBe(110)
+  })
+  it('el banco alcanza para cada bloque', () => {
+    for (const b of SIMULACRO) expect(blockPool(ALL_QUESTIONS, b).length, b.label).toBeGreaterThanOrEqual(b.questions)
+  })
+  it('no repite preguntas entre bloques', () => {
+    const used = new Set<string>()
+    const ids = SIMULACRO.flatMap((b) => simulacroBlock(ALL_QUESTIONS, b, used).map((q) => q.id))
+    expect(new Set(ids).size).toBe(ids.length)
   })
 })

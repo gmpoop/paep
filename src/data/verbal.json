@@ -594,5 +594,235 @@
     "tip": "Un buen título cubre todo el texto, ni más ni menos.",
     "source": "generada",
     "verified": true
+  },
+  {
+    "id": "verb-cmp-001",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "¿En qué difieren principalmente los dos textos?",
+    "passage": "Texto 1. El trabajo remoto aumenta la productividad: elimina traslados, reduce interrupciones y permite que cada persona organice su jornada. Varias empresas reportan menos ausencias y mayor retención de talento desde que adoptaron este esquema.\n\nTexto 2. Aunque el trabajo remoto ofrece flexibilidad, debilita la colaboración espontánea que surge en la oficina. Los equipos nuevos tardan más en integrarse y la comunicación depende de reuniones programadas, lo que puede frenar la innovación.",
+    "options": [
+      "Ambos rechazan el trabajo remoto.",
+      "El texto 1 destaca la productividad; el 2, los costos para la colaboración.",
+      "El texto 2 presenta datos de empresas.",
+      "El texto 1 habla de innovación.",
+      "Ambos se centran en los traslados."
+    ],
+    "answer": 1,
+    "explanation": "El 1 defiende el trabajo remoto por **productividad**; el 2 matiza señalando que **debilita la colaboración**.",
+    "tip": "En análisis crítico, identifica primero la postura de cada texto en una frase.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-002",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "¿Con qué afirmación estarían de acuerdo **ambos** autores?",
+    "passage": "Texto 1. El trabajo remoto aumenta la productividad: elimina traslados, reduce interrupciones y permite que cada persona organice su jornada. Varias empresas reportan menos ausencias y mayor retención de talento desde que adoptaron este esquema.\n\nTexto 2. Aunque el trabajo remoto ofrece flexibilidad, debilita la colaboración espontánea que surge en la oficina. Los equipos nuevos tardan más en integrarse y la comunicación depende de reuniones programadas, lo que puede frenar la innovación.",
+    "options": [
+      "El trabajo remoto debe prohibirse.",
+      "Los equipos nuevos se integran mejor a distancia.",
+      "La oficina reduce las ausencias.",
+      "La innovación aumenta con el trabajo remoto.",
+      "El trabajo remoto da flexibilidad para organizar la jornada."
+    ],
+    "answer": 4,
+    "explanation": "El texto 1 dice que permite organizar la jornada y el 2 reconoce que «ofrece **flexibilidad**». Es el único punto común.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-003",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 3,
+    "prompt": "¿Qué argumento del texto 2 responde a la idea de que el remoto «reduce interrupciones» (texto 1)?",
+    "passage": "Texto 1. El trabajo remoto aumenta la productividad: elimina traslados, reduce interrupciones y permite que cada persona organice su jornada. Varias empresas reportan menos ausencias y mayor retención de talento desde que adoptaron este esquema.\n\nTexto 2. Aunque el trabajo remoto ofrece flexibilidad, debilita la colaboración espontánea que surge en la oficina. Los equipos nuevos tardan más en integrarse y la comunicación depende de reuniones programadas, lo que puede frenar la innovación.",
+    "options": [
+      "La retención de talento mejora.",
+      "Se eliminan los traslados.",
+      "La comunicación depende de reuniones programadas y se pierde la colaboración espontánea.",
+      "Las empresas reportan menos ausencias.",
+      "La jornada se vuelve más larga."
+    ],
+    "answer": 2,
+    "explanation": "Lo que el texto 1 ve como ventaja (menos interrupciones) el 2 lo ve como pérdida de **colaboración espontánea**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-004",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "El tono del texto 2 es principalmente:",
+    "passage": "Texto 1. El trabajo remoto aumenta la productividad: elimina traslados, reduce interrupciones y permite que cada persona organice su jornada. Varias empresas reportan menos ausencias y mayor retención de talento desde que adoptaron este esquema.\n\nTexto 2. Aunque el trabajo remoto ofrece flexibilidad, debilita la colaboración espontánea que surge en la oficina. Los equipos nuevos tardan más en integrarse y la comunicación depende de reuniones programadas, lo que puede frenar la innovación.",
+    "options": [
+      "matizado o crítico",
+      "entusiasta",
+      "indiferente",
+      "humorístico",
+      "narrativo"
+    ],
+    "answer": 0,
+    "explanation": "Reconoce una ventaja («aunque ofrece flexibilidad») y luego expone desventajas: tono **crítico y matizado**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-005",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "¿Qué idea del texto 1 **cuestiona** el texto 2?",
+    "passage": "Texto 1. Los automóviles eléctricos son clave para reducir la contaminación urbana: no emiten gases por el escape y su costo de mantenimiento es menor. Su adopción masiva es cuestión de tiempo.\n\nTexto 2. Un auto eléctrico es tan limpio como la electricidad que lo carga. En regiones donde la energía proviene del carbón, sus beneficios ambientales se reducen; además, la producción de baterías exige minerales cuya extracción tiene costos sociales y ecológicos.",
+    "options": [
+      "Que los autos eléctricos no emiten gases por el escape.",
+      "Que su mantenimiento es más barato.",
+      "Que su adopción reducirá claramente la contaminación.",
+      "Que existen ciudades contaminadas.",
+      "Que las baterías usan minerales."
+    ],
+    "answer": 2,
+    "explanation": "El 2 no niega que no haya emisiones por el escape, pero **cuestiona el beneficio ambiental total**: depende de la fuente de electricidad y de las baterías.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-006",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 3,
+    "prompt": "¿Qué supuesto hace el texto 1 que el texto 2 hace explícito como problema?",
+    "options": [
+      "Que los autos eléctricos son caros.",
+      "Que el mantenimiento es costoso.",
+      "Que la electricidad proviene de fuentes limpias.",
+      "Que la gente prefiere autos de gasolina.",
+      "Que no hay suficientes cargadores."
+    ],
+    "answer": 2,
+    "explanation": "El 1 da por hecho que el auto eléctrico es limpio; el 2 señala que eso **depende de cómo se genera la electricidad**.",
+    "tip": "Supuesto = lo que un texto da por cierto sin decirlo.",
+    "source": "generada",
+    "verified": true,
+    "passage": "Texto 1. Los automóviles eléctricos son clave para reducir la contaminación urbana: no emiten gases por el escape y su costo de mantenimiento es menor. Su adopción masiva es cuestión de tiempo.\n\nTexto 2. Un auto eléctrico es tan limpio como la electricidad que lo carga. En regiones donde la energía proviene del carbón, sus beneficios ambientales se reducen; además, la producción de baterías exige minerales cuya extracción tiene costos sociales y ecológicos."
+  },
+  {
+    "id": "verb-cmp-007",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "Según el texto 2, ¿en qué caso se reducen los beneficios ambientales del auto eléctrico?",
+    "passage": "Texto 1. Los automóviles eléctricos son clave para reducir la contaminación urbana: no emiten gases por el escape y su costo de mantenimiento es menor. Su adopción masiva es cuestión de tiempo.\n\nTexto 2. Un auto eléctrico es tan limpio como la electricidad que lo carga. En regiones donde la energía proviene del carbón, sus beneficios ambientales se reducen; además, la producción de baterías exige minerales cuya extracción tiene costos sociales y ecológicos.",
+    "options": [
+      "Cuando la ciudad es pequeña.",
+      "Cuando el auto es nuevo.",
+      "Cuando se usa poco.",
+      "Cuando la electricidad proviene del carbón.",
+      "Cuando el mantenimiento es barato."
+    ],
+    "answer": 3,
+    "explanation": "Lo dice textualmente: «en regiones donde la energía proviene del **carbón**».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-008",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 3,
+    "prompt": "¿Cuál sería un buen título que abarque **ambos** textos?",
+    "passage": "Texto 1. Los automóviles eléctricos son clave para reducir la contaminación urbana: no emiten gases por el escape y su costo de mantenimiento es menor. Su adopción masiva es cuestión de tiempo.\n\nTexto 2. Un auto eléctrico es tan limpio como la electricidad que lo carga. En regiones donde la energía proviene del carbón, sus beneficios ambientales se reducen; además, la producción de baterías exige minerales cuya extracción tiene costos sociales y ecológicos.",
+    "options": [
+      "El fin de la gasolina",
+      "La minería en el siglo XXI",
+      "Cómo cargar un auto eléctrico",
+      "Autos eléctricos: ventajas y límites ambientales",
+      "El carbón como energía del futuro"
+    ],
+    "answer": 3,
+    "explanation": "Un título para ambos debe incluir la postura favorable (texto 1) y los **límites** (texto 2).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-009",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "¿Qué relación hay entre los dos textos?",
+    "passage": "Texto 1. Las redes sociales democratizaron la información: cualquier persona puede publicar y denunciar abusos sin depender de los grandes medios.\n\nTexto 2. La facilidad para publicar en redes sociales también facilita la desinformación. Sin verificación, los rumores se difunden más rápido que las correcciones, y los algoritmos premian el contenido que provoca emociones fuertes.",
+    "options": [
+      "El 2 señala un efecto negativo de la misma característica que el 1 elogia.",
+      "El 2 repite los argumentos del 1.",
+      "Los dos tratan temas distintos.",
+      "El 1 refuta al 2.",
+      "Ambos critican a los grandes medios."
+    ],
+    "answer": 0,
+    "explanation": "Ambos parten de la **facilidad para publicar**: el 1 la ve como democratización; el 2, como vía para la desinformación.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-010",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "Según el texto 2, ¿por qué se difunde la desinformación?",
+    "passage": "Texto 1. Las redes sociales democratizaron la información: cualquier persona puede publicar y denunciar abusos sin depender de los grandes medios.\n\nTexto 2. La facilidad para publicar en redes sociales también facilita la desinformación. Sin verificación, los rumores se difunden más rápido que las correcciones, y los algoritmos premian el contenido que provoca emociones fuertes.",
+    "options": [
+      "Porque los grandes medios la promueven.",
+      "Porque pocas personas publican.",
+      "Porque las correcciones son más rápidas.",
+      "Porque falta verificación y los algoritmos premian lo emocional.",
+      "Porque las redes están prohibidas."
+    ],
+    "answer": 3,
+    "explanation": "El texto menciona la **falta de verificación** y que los **algoritmos premian** el contenido emocional.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-011",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 3,
+    "prompt": "¿Cuál de estas afirmaciones **debilitaría** el argumento del texto 1?",
+    "options": [
+      "Muchas denuncias en redes han expuesto abusos reales.",
+      "Cualquier persona puede abrir una cuenta gratis.",
+      "Los periódicos también usan redes sociales.",
+      "Hay más usuarios cada año.",
+      "La mayoría de lo que circula en redes lo publican pocas cuentas muy grandes."
+    ],
+    "answer": 4,
+    "explanation": "Si unas pocas cuentas dominan lo que circula, la información **no está tan democratizada** como afirma el texto 1.",
+    "tip": "Debilitar = dato que contradice la conclusión o su supuesto.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "verb-cmp-012",
+    "section": "verbal",
+    "topic": "comparación de textos",
+    "difficulty": 2,
+    "prompt": "En el texto 2, la palabra «premian» significa:",
+    "passage": "Texto 1. Las redes sociales democratizaron la información: cualquier persona puede publicar y denunciar abusos sin depender de los grandes medios.\n\nTexto 2. La facilidad para publicar en redes sociales también facilita la desinformación. Sin verificación, los rumores se difunden más rápido que las correcciones, y los algoritmos premian el contenido que provoca emociones fuertes.",
+    "options": [
+      "castigan",
+      "ignoran",
+      "eliminan",
+      "verifican",
+      "favorecen"
+    ],
+    "answer": 4,
+    "explanation": "Los algoritmos **favorecen** (dan más visibilidad a) el contenido emocional.",
+    "source": "generada",
+    "verified": true
   }
 ]

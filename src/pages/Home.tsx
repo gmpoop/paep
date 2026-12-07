@@ -54,6 +54,7 @@ export function Home() {
     else if (k === 'd') navigate('debilidades')
     else if (k === 'm') navigate('practica')
     else if (k === 'p') navigate('progreso')
+    else if (k === 'g') navigate('guia')
   })
 
   const lastLabel = isNew
@@ -187,6 +188,7 @@ export function Home() {
           <ModeLink to="repaso" k="R" icon="🔁" title="Repaso de errores" sub={reviewCount ? `${reviewCount} pendiente${reviewCount === 1 ? '' : 's'}` : 'Nada pendiente 🎉'} />
           <ModeLink to="errores" icon="📖" title="Leer mis errores" sub="Respuestas y explicaciones, sin contestar" />
           <ModeLink to="debilidades" k="D" icon="📉" title="Debilidades" sub="% de aciertos por tema" />
+          <ModeLink to="guia" k="G" icon="🏫" title="Guía oficial PAEP 2026" sub="Simulador oficial, estructura, ensayo y recomendaciones" />
         </div>
       </section>
     </div>
