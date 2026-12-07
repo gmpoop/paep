@@ -568,5 +568,305 @@
     "explanation": "Cada letra se sustituye por la siguiente del alfabeto: C→D, A→B, S→T. Entonces P→Q, E→F, R→S, R→S, O→P = **QFSSP**.",
     "source": "generada",
     "verified": true
+  },
+  {
+    "id": "int-mat-001",
+    "section": "integrado",
+    "topic": "matrices",
+    "difficulty": 2,
+    "prompt": "¿Qué número falta en la matriz?\n\n| | | |\n|---|---|---|\n| 2 | 4 | 8 |\n| 3 | 6 | 12 |\n| 5 | 10 | **?** |",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "12",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "En cada fila se multiplica por 2: 5 → 10 → **20**.",
+    "tip": "En matrices, busca la regla por filas y compruébala por columnas.",
+    "source": "generada",
+    "verified": true,
+    "check": "10*2"
+  },
+  {
+    "id": "int-mat-002",
+    "section": "integrado",
+    "topic": "matrices",
+    "difficulty": 2,
+    "prompt": "En esta matriz todas las filas suman lo mismo. ¿Qué número falta?\n\n| | | |\n|---|---|---|\n| 4 | 9 | 2 |\n| 3 | 5 | 7 |\n| 8 | 1 | **?** |",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Las filas suman 15: 8 + 1 + ? = 15 ⇒ **6**.",
+    "source": "generada",
+    "verified": true,
+    "check": "15-9"
+  },
+  {
+    "id": "int-mat-003",
+    "section": "integrado",
+    "topic": "matrices",
+    "difficulty": 3,
+    "prompt": "¿Qué término completa la serie? **A1, C3, E5, G7, …**",
+    "options": [
+      "H8",
+      "I9",
+      "I8",
+      "J10",
+      "H9"
+    ],
+    "answer": 1,
+    "explanation": "La letra avanza de 2 en 2 (A, C, E, G, **I**) y el número es la posición de la letra en el alfabeto (I = 9): **I9**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-met-001",
+    "section": "integrado",
+    "topic": "metáforas",
+    "difficulty": 1,
+    "prompt": "En la frase «El tiempo es oro», *oro* significa:",
+    "options": [
+      "dinero",
+      "brillante",
+      "pesado",
+      "antiguo",
+      "valioso"
+    ],
+    "answer": 4,
+    "explanation": "La metáfora compara el tiempo con el oro por su **valor**, no por su color ni por ser dinero literal.",
+    "tip": "En metáforas, busca la cualidad que comparten los dos términos.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-met-002",
+    "section": "integrado",
+    "topic": "metáforas",
+    "difficulty": 2,
+    "prompt": "En «Sus palabras fueron un bálsamo para la familia», *bálsamo* significa:",
+    "options": [
+      "medicina",
+      "perfume",
+      "herida",
+      "alivio",
+      "silencio"
+    ],
+    "answer": 3,
+    "explanation": "Un bálsamo calma el dolor; las palabras dieron **alivio** emocional. «Medicina» es el sentido literal, no el figurado.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-ord-001",
+    "section": "integrado",
+    "topic": "distribución y orden",
+    "difficulty": 2,
+    "prompt": "Ana es más alta que Beto pero más baja que Carla. Daniel es más bajo que Beto. Elena es más alta que Carla. ¿Quién es el segundo más alto?",
+    "options": [
+      "Ana",
+      "Carla",
+      "Beto",
+      "Daniel",
+      "Elena"
+    ],
+    "answer": 1,
+    "explanation": "Orden: Elena > **Carla** > Ana > Beto > Daniel.",
+    "tip": "Escribe las relaciones en una línea vertical y acomoda a cada persona.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-ord-002",
+    "section": "integrado",
+    "topic": "distribución y orden",
+    "difficulty": 3,
+    "prompt": "Cinco autos están en fila. El rojo está inmediatamente delante del azul. El verde está al final. El blanco está al principio. El negro no está junto al blanco. ¿Qué auto ocupa el segundo lugar?",
+    "options": [
+      "rojo",
+      "azul",
+      "negro",
+      "verde",
+      "blanco"
+    ],
+    "answer": 0,
+    "explanation": "Blanco 1.º, verde 5.º. Quedan 2.º–4.º para rojo, azul y negro; el negro no puede ir 2.º (junto al blanco) y rojo-azul van juntos: **rojo** 2.º, azul 3.º, negro 4.º.",
+    "tip": "Coloca primero los datos fijos (principio/final) y luego las restricciones.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-inf-001",
+    "section": "integrado",
+    "topic": "inferencias deductivas",
+    "difficulty": 2,
+    "prompt": "Todos los ingenieros saben cálculo. Algunos gerentes son ingenieros. Por lo tanto:",
+    "options": [
+      "Todos los gerentes saben cálculo.",
+      "Algunos gerentes saben cálculo.",
+      "Ningún gerente sabe cálculo.",
+      "Todos los que saben cálculo son ingenieros.",
+      "Algunos ingenieros no son gerentes."
+    ],
+    "answer": 1,
+    "explanation": "Los gerentes que son ingenieros saben cálculo, así que **algunos gerentes saben cálculo**. No se puede afirmar nada de todos los gerentes, y la D invierte la premisa.",
+    "tip": "Silogismo categórico: «todos los A son B» no significa «todos los B son A».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-inf-002",
+    "section": "integrado",
+    "topic": "inferencias deductivas",
+    "difficulty": 2,
+    "prompt": "Si llueve, el partido se suspende. El partido **no** se suspendió. Por lo tanto:",
+    "options": [
+      "Llovió.",
+      "Tal vez llovió.",
+      "El partido se jugó bajo techo.",
+      "No se puede concluir nada.",
+      "No llovió."
+    ],
+    "answer": 4,
+    "explanation": "Razonamiento hipotético (*modus tollens*): si P → Q y no Q, entonces **no P**: no llovió.",
+    "tip": "Si P → Q: de «no Q» sí se concluye «no P»; de «Q» no se concluye nada sobre P.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-inf-003",
+    "section": "integrado",
+    "topic": "inferencias deductivas",
+    "difficulty": 1,
+    "prompt": "O Mario viaja en avión o viaja en autobús. Mario no viaja en avión. Por lo tanto:",
+    "options": [
+      "Mario viaja en autobús.",
+      "Mario no viaja.",
+      "Mario viaja en auto.",
+      "Mario viaja en avión mañana.",
+      "No se puede saber."
+    ],
+    "answer": 0,
+    "explanation": "Silogismo disyuntivo: si una de dos opciones es falsa, la otra es verdadera: **autobús**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-inf-004",
+    "section": "integrado",
+    "topic": "inferencias inductivas",
+    "difficulty": 3,
+    "prompt": "Sin oxígeno no hay combustión, pero que haya oxígeno no garantiza que algo arda. Entonces el oxígeno es una causa:",
+    "options": [
+      "necesaria pero no suficiente",
+      "suficiente pero no necesaria",
+      "necesaria y suficiente",
+      "ni necesaria ni suficiente",
+      "accidental"
+    ],
+    "answer": 0,
+    "explanation": "Sin él no ocurre el efecto (**necesaria**), pero por sí solo no lo produce (**no suficiente**).",
+    "tip": "Necesaria: sin ella no hay efecto. Suficiente: con ella siempre hay efecto.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-inf-005",
+    "section": "integrado",
+    "topic": "inferencias inductivas",
+    "difficulty": 2,
+    "prompt": "En 200 tiendas, cada vez que se colocó el producto a la altura de los ojos sus ventas subieron. La conclusión inductiva más razonable es:",
+    "options": [
+      "El producto es el mejor del mercado.",
+      "Todas las tiendas venden más que antes.",
+      "Colocar el producto a la altura de los ojos tiende a aumentar sus ventas.",
+      "Las ventas suben sin importar la ubicación.",
+      "El precio del producto bajó."
+    ],
+    "answer": 2,
+    "explanation": "La **generalización** se apoya en las observaciones repetidas: la ubicación se asocia con más ventas. Las demás añaden datos que el texto no da.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-exp-001",
+    "section": "integrado",
+    "topic": "expansión y contracción de ideas",
+    "difficulty": 2,
+    "prompt": "«En la empresa, los pedidos llegan tarde porque el almacén no tiene inventario actualizado; los clientes se quejan y algunos ya cancelaron contratos.» ¿Cuál es la **causa** del problema?",
+    "options": [
+      "Los pedidos llegan tarde.",
+      "Los clientes se quejan.",
+      "El inventario del almacén no está actualizado.",
+      "Algunos clientes cancelaron.",
+      "Contratar más repartidores."
+    ],
+    "answer": 2,
+    "explanation": "Problema: pedidos tarde. **Causa**: inventario desactualizado. Consecuencias: quejas y cancelaciones. E sería una alternativa de solución (y no ataca la causa).",
+    "tip": "Separa siempre: problema → causas → consecuencias → soluciones.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-exp-002",
+    "section": "integrado",
+    "topic": "expansión y contracción de ideas",
+    "difficulty": 2,
+    "prompt": "Con el mismo caso (pedidos tarde por inventario desactualizado; quejas y cancelaciones), ¿cuál es la **mejor alternativa de solución**?",
+    "options": [
+      "Implementar un sistema de inventario en tiempo real.",
+      "Ofrecer descuentos a quienes se quejen.",
+      "Despedir al personal de ventas.",
+      "Dejar de aceptar pedidos grandes.",
+      "Pedir a los clientes más paciencia."
+    ],
+    "answer": 0,
+    "explanation": "La mejor solución ataca la **causa** (inventario desactualizado). Las demás atienden síntomas o generan nuevos problemas.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-exp-003",
+    "section": "integrado",
+    "topic": "expansión y contracción de ideas",
+    "difficulty": 1,
+    "prompt": "«Muchos estudiantes no desayunan, se distraen en clase y bajan sus calificaciones.» ¿Cuál es una **consecuencia** del problema?",
+    "options": [
+      "No desayunar",
+      "Bajan sus calificaciones",
+      "Ofrecer desayunos escolares",
+      "Levantarse tarde",
+      "Falta de dinero"
+    ],
+    "answer": 1,
+    "explanation": "Problema: no desayunan. **Consecuencias**: distracción y menores calificaciones. C es solución; D y E son posibles causas.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "int-bus-001",
+    "section": "integrado",
+    "topic": "búsqueda exhaustiva",
+    "difficulty": 3,
+    "prompt": "Un número de dos cifras tiene cifras que suman 9. Si se invierten las cifras, el número aumenta en 27. ¿Cuál es el número?",
+    "options": [
+      "27",
+      "45",
+      "18",
+      "36",
+      "54"
+    ],
+    "answer": 3,
+    "explanation": "Prueba las opciones: 36 → 3 + 6 = 9 y 63 − 36 = **27** ✓. (45 → 54, aumenta 9.)",
+    "tip": "Búsqueda exhaustiva: cuando hay opciones, sustituir y descartar suele ser lo más rápido.",
+    "source": "generada",
+    "verified": true,
+    "check": "36"
   }
 ]

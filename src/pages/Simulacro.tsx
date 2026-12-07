@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { Attempt, Question, Section } from '../types'
 import { sectionName } from '../types'
-import { SIMULACRO } from '../config/exam'
+import { ESSAY_MINUTES, SIMULACRO } from '../config/exam'
 import { useStore } from '../lib/store'
-import { simulacroBlock } from '../lib/selector'
+import { blockPool, simulacroBlock } from '../lib/selector'
 import { navigate } from '../lib/router'
 import { nowLocalIso } from '../lib/stats'
 import { optionKey, useHotkeys } from '../lib/useHotkeys'
@@ -15,6 +15,7 @@ import { Icon } from '../components/Icon'
 import { SimResults, type SimItem } from './Results'
 
 interface Block {
+  label?: string
   section: Section
   minutes: number
   qs: Question[]
@@ -73,13 +74,14 @@ export function Simulacro() {
     saveRun(r)
   }, [])
 
-  const plan = SIMULACRO.map((b) => ({ ...b, available: pool.filter((q) => q.section === b.section).length }))
+  const plan = SIMULACRO.map((b) => ({ ...b, available: blockPool(pool, b).length }))
 
   const startRun = () => {
     const now = Date.now()
     setSaved(null)
+    const used = new Set<string>()
     setRun({
-      blocks: SIMULACRO.map((b) => ({ section: b.section, minutes: b.minutes, qs: simulacroBlock(pool, b.section, b.questions) })).filter(
+      blocks: SIMULACRO.map((b) => ({ label: b.label, section: b.section, minutes: b.minutes, qs: simulacroBlock(pool, b, used) })).filter(
         (b) => b.qs.length > 0,
       ),
       b: 0,
@@ -257,8 +259,8 @@ export function Simulacro() {
             </thead>
             <tbody>
               {plan.map((b) => (
-                <tr key={b.section} className="border-t border-slate-200 dark:border-slate-800">
-                  <td className="px-3 py-2">{sectionName(b.section)}</td>
+                <tr key={b.label} className="border-t border-slate-200 dark:border-slate-800">
+                  <td className="px-3 py-2">{b.label}</td>
                   <td className="px-3 tabular-nums">
                     {Math.min(b.questions, b.available)}
                     {b.available < b.questions && <span className="text-xs text-amber-600"> (banco: {b.available})</span>}
@@ -270,7 +272,10 @@ export function Simulacro() {
           </table>
         </div>
         <p className="hk text-sm text-slate-500">Atajos: 1–5/A–E responder · Enter siguiente · ←/→ navegar · F marcar · Esc×2 salir.</p>
-        <p className="text-xs text-slate-400">Los bloques y minutos son de ejemplo (no oficiales).</p>
+        <p className="text-xs text-slate-400">
+          Bloques y número de preguntas según la guía oficial PAEP-AD; los minutos por bloque son estimados (total oficial 2 h 45 min). El
+          bloque 10 es el ensayo ({ESSAY_MINUTES} min): practícalo aparte con la Guía.
+        </p>
         <button type="button" onClick={startRun} className="rounded-xl bg-indigo-600 px-8 py-4 text-lg font-semibold text-white sm:self-start">
           {saved ? 'Empezar uno nuevo' : 'Empezar'} <kbd className="hk ml-1 text-xs opacity-70">Enter</kbd>
         </button>
@@ -289,7 +294,7 @@ export function Simulacro() {
       <div className="sticky top-0 z-10 -mx-4 flex flex-col gap-2 bg-slate-50/95 px-4 pt-1 pb-2 backdrop-blur dark:bg-slate-950/95">
         <div className="flex items-center justify-between gap-2">
           <h1 className="truncate font-bold">
-            {run.b + 1}/{run.blocks.length} · {sectionName(block.section)}
+            {run.b + 1}/{run.blocks.length} · {block.label ?? sectionName(block.section)}
           </h1>
           <Timer key={run.b} start={run.blockStart} limitMs={block.minutes * 60_000} label="⏳" />
         </div>
@@ -367,7 +372,7 @@ export function Simulacro() {
         </>
       ) : (
         <div className="anim-pop flex flex-col gap-4 py-6">
-          <p className="text-xl font-semibold">Fin del bloque: {sectionName(block.section)}</p>
+          <p className="text-xl font-semibold">Fin del bloque: {block.label ?? sectionName(block.section)}</p>
           <p>
             {unanswered > 0 ? `${unanswered} sin contestar. ` : 'Todas contestadas. '}
             {marked.length > 0 && `${marked.length} marcadas para revisar.`}

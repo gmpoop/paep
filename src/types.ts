@@ -3,7 +3,7 @@ export type Section = 'verbal' | 'cuantitativo' | 'integrado' | 'redaccion' | 'i
 export const SECTIONS: { id: Section; name: string; short: string }[] = [
   { id: 'verbal', name: 'Razonamiento verbal', short: 'Verbal' },
   { id: 'cuantitativo', name: 'Razonamiento cuantitativo', short: 'Cuantitativo' },
-  { id: 'integrado', name: 'Razonamiento integrado', short: 'Integrado' },
+  { id: 'integrado', name: 'Habilidad cognitiva', short: 'Cognitiva' },
   { id: 'redaccion', name: 'Redacción', short: 'Redacción' },
   { id: 'ingles', name: 'Inglés', short: 'Inglés' },
 ]

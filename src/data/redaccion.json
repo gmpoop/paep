@@ -547,5 +547,279 @@
     "tip": "Pronombres y demostrativos («este fenómeno», «ello») siempre van después de lo que mencionan.",
     "source": "generada",
     "verified": true
+  },
+  {
+    "id": "red-par-001",
+    "section": "redaccion",
+    "topic": "parónimos",
+    "difficulty": 1,
+    "prompt": "Elige la palabra correcta: «Tiene la ___ necesaria para el puesto: domina tres idiomas.»",
+    "options": [
+      "aptitud",
+      "actitud",
+      "altitud",
+      "actividad"
+    ],
+    "answer": 0,
+    "explanation": "**Aptitud** = capacidad para hacer algo. *Actitud* = disposición o manera de comportarse.",
+    "tip": "Aptitud → «apto» (capaz). Actitud → «acto» (comportamiento).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-par-002",
+    "section": "redaccion",
+    "topic": "parónimos",
+    "difficulty": 2,
+    "prompt": "Elige la opción correcta: «El gobierno debe ___ de agua a las comunidades.»",
+    "options": [
+      "prever",
+      "preveer",
+      "provenir",
+      "proveer"
+    ],
+    "answer": 3,
+    "explanation": "**Proveer** = abastecer. *Prever* = ver con anticipación. «Preveer» no existe.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-par-003",
+    "section": "redaccion",
+    "topic": "parónimos",
+    "difficulty": 2,
+    "prompt": "¿En qué oración se usa bien la palabra?",
+    "options": [
+      "El medicamento tuvo un buen afecto.",
+      "Le tiene mucho efecto a su perro.",
+      "Toda causa tiene un efecto.",
+      "Guardó sus afectos personales en la maleta."
+    ],
+    "answer": 2,
+    "explanation": "**Efecto** = consecuencia (y también «efectos personales»). **Afecto** = cariño.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-bar-001",
+    "section": "redaccion",
+    "topic": "barbarismos",
+    "difficulty": 1,
+    "prompt": "¿Qué oración está escrita correctamente?",
+    "options": [
+      "Ojalá que no haiga tráfico.",
+      "Ojalá que no haya tráfico.",
+      "Ojalá que no aiga tráfico.",
+      "Ojalá que no halla tráfico."
+    ],
+    "answer": 1,
+    "explanation": "La forma correcta es **haya** (verbo haber). *Haiga* es barbarismo; *halla* es de hallar (encontrar).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-bar-002",
+    "section": "redaccion",
+    "topic": "barbarismos",
+    "difficulty": 1,
+    "prompt": "¿Cuál es la forma correcta?",
+    "options": [
+      "¿Ya comistes?",
+      "¿Ya comites?",
+      "¿Ya comísteis?",
+      "¿Ya comiste?"
+    ],
+    "answer": 3,
+    "explanation": "La 2.ª persona del pretérito no lleva *-s* final: **comiste**, dijiste, fuiste.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-ple-001",
+    "section": "redaccion",
+    "topic": "pleonasmos",
+    "difficulty": 1,
+    "prompt": "¿Qué oración **no** contiene un pleonasmo (redundancia)?",
+    "options": [
+      "Subió para arriba a buscarlo.",
+      "Lo vi con mis propios ojos.",
+      "Salió de la sala.",
+      "¡Salga afuera inmediatamente!"
+    ],
+    "answer": 2,
+    "explanation": "«Subir para arriba», «ver con mis propios ojos» y «salir afuera» repiten información. **«Salió de la sala»** no es redundante.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-ple-002",
+    "section": "redaccion",
+    "topic": "pleonasmos",
+    "difficulty": 2,
+    "prompt": "Elige la opción sin redundancia:",
+    "options": [
+      "Es un regalo gratis para ti.",
+      "Volvió a repetir la explicación.",
+      "Es un regalo para ti.",
+      "Fue un hecho real y verdadero."
+    ],
+    "answer": 2,
+    "explanation": "Todo regalo es gratis; «volver a repetir» y «real y verdadero» también sobran. Correcta: **«Es un regalo para ti.»**",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-ger-001",
+    "section": "redaccion",
+    "topic": "gerundios",
+    "difficulty": 2,
+    "prompt": "¿Qué oración usa correctamente el gerundio?",
+    "options": [
+      "Había una caja conteniendo lápices.",
+      "Llegó el director, iniciándose el acto de inmediato.",
+      "Se fue caminando a su casa.",
+      "Envío carta solicitando empleo, siendo aceptado al día siguiente."
+    ],
+    "answer": 2,
+    "explanation": "El gerundio indica una acción **simultánea** (o anterior) a la del verbo principal: *se fue caminando*. Es incorrecto usarlo como adjetivo (*caja conteniendo*) o para consecuencias posteriores.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-ger-002",
+    "section": "redaccion",
+    "topic": "gerundios",
+    "difficulty": 2,
+    "prompt": "Corrige: «Se aprobó la ley, entrando en vigor al día siguiente.»",
+    "options": [
+      "Se aprobó la ley, entrando en vigor después.",
+      "Aprobándose la ley, entró en vigor al día siguiente.",
+      "Se aprobó la ley, habiendo entrado en vigor al día siguiente.",
+      "Se aprobó la ley, que entró en vigor al día siguiente."
+    ],
+    "answer": 3,
+    "explanation": "El gerundio de **posterioridad** es incorrecto. Se sustituye por una oración: *que entró en vigor*.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-sol-001",
+    "section": "redaccion",
+    "topic": "solecismos",
+    "difficulty": 1,
+    "prompt": "¿Qué oración es correcta?",
+    "options": [
+      "Hubo muchas manifestaciones.",
+      "Hubieron muchas manifestaciones.",
+      "Habían muchas manifestaciones.",
+      "Hubieran muchas manifestaciones ayer."
+    ],
+    "answer": 0,
+    "explanation": "*Haber* como existencia es **impersonal**: siempre en singular (hubo, había, habrá).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-sol-002",
+    "section": "redaccion",
+    "topic": "solecismos",
+    "difficulty": 2,
+    "prompt": "¿Qué opción es correcta?",
+    "options": [
+      "Fueron noches demasiadas frías.",
+      "Fueron noches demasiados fríos.",
+      "Fueron noches demasiado frías.",
+      "Fueron noches demasiada fría."
+    ],
+    "answer": 2,
+    "explanation": "*Demasiado* modifica al adjetivo (*frías*): funciona como adverbio y **no cambia**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-sol-003",
+    "section": "redaccion",
+    "topic": "solecismos",
+    "difficulty": 2,
+    "prompt": "Elige la forma correcta:",
+    "options": [
+      "Tanto es así que renunció.",
+      "Tan es así que renunció.",
+      "Tanto así es que renunció.",
+      "Tan así fue que renunció."
+    ],
+    "answer": 0,
+    "explanation": "La locución correcta es **«tanto es así que»**. *Tan es así* es solecismo.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-tex-001",
+    "section": "redaccion",
+    "topic": "coherencia y cohesión",
+    "difficulty": 2,
+    "prompt": "«María compró un libro y una lámpara. ___ le costó más de lo que pensaba porque era importada.» ¿Qué palabra mantiene la cohesión?",
+    "options": [
+      "Este",
+      "Ello",
+      "Esta",
+      "Aquel"
+    ],
+    "answer": 2,
+    "explanation": "El referente es la **lámpara** (femenino, la más cercana): *Esta*. *Este* se referiría al libro, que no se describe como importado.",
+    "tip": "Revisa a qué sustantivo se refiere el pronombre y que coincida en género y número.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-tex-002",
+    "section": "redaccion",
+    "topic": "coherencia y cohesión",
+    "difficulty": 3,
+    "prompt": "¿Qué oración **rompe la coherencia** del párrafo? (1) El reciclaje reduce la basura en rellenos sanitarios. (2) Además, ahorra materias primas y energía. (3) Mi primo vive cerca de un relleno sanitario. (4) Por eso, separar residuos en casa tiene un impacto real.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "La oración **3** es una anécdota que no aporta a la idea del párrafo (beneficios del reciclaje).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-lex-001",
+    "section": "redaccion",
+    "topic": "adecuación léxica",
+    "difficulty": 2,
+    "prompt": "¿Qué opción es adecuada para un **correo formal** a un director?",
+    "options": [
+      "Qué onda, le mando el reporte.",
+      "Ahí le va el reporte, jefe.",
+      "Le envío el reporte solicitado.",
+      "Le aviento el reporte al rato."
+    ],
+    "answer": 2,
+    "explanation": "El **registro formal** evita coloquialismos (*qué onda*, *ahí le va*, *aventar*).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "red-lex-002",
+    "section": "redaccion",
+    "topic": "adecuación léxica",
+    "difficulty": 2,
+    "prompt": "Elige la palabra más **precisa**: «El comité ___ la propuesta después de analizarla.»",
+    "options": [
+      "hizo",
+      "dio",
+      "puso",
+      "aprobó"
+    ],
+    "answer": 3,
+    "explanation": "Los verbos comodín (*hacer*, *dar*, *poner*) son imprecisos; **aprobó** dice exactamente qué pasó.",
+    "source": "generada",
+    "verified": true
   }
 ]

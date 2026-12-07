@@ -766,5 +766,324 @@
     "source": "generada",
     "verified": true,
     "check": "6/36"
+  },
+  {
+    "id": "cuant-cal-001",
+    "section": "cuantitativo",
+    "topic": "cálculo",
+    "difficulty": 2,
+    "prompt": "Si y = 3x² - 2x, ¿cuál es la razón de cambio de y con respecto a x cuando x = 2?",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "14",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "La razón de cambio es la derivada: y' = 6x - 2. En x = 2: 12 - 2 = **10**.",
+    "tip": "Razón de cambio = derivada evaluada en el punto.",
+    "source": "generada",
+    "verified": true,
+    "check": "6*2-2"
+  },
+  {
+    "id": "cuant-cal-002",
+    "section": "cuantitativo",
+    "topic": "cálculo",
+    "difficulty": 2,
+    "prompt": "¿Cuál es el valor máximo de f(x) = -x² + 6x + 1?",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "12",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "f'(x) = −2x + 6 = 0 ⇒ x = 3. f(3) = −9 + 18 + 1 = **10**. Como el coeficiente de x² es negativo, es un máximo.",
+    "tip": "Máximo/mínimo: deriva, iguala a cero y evalúa la función (no la derivada).",
+    "source": "generada",
+    "verified": true,
+    "check": "-(3**2)+6*3+1"
+  },
+  {
+    "id": "cuant-cal-003",
+    "section": "cuantitativo",
+    "topic": "cálculo",
+    "difficulty": 2,
+    "prompt": "¿Cuál es el área bajo la recta y = 2x entre x = 0 y x = 3?",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "3",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "Es un triángulo de base 3 y altura 2·3 = 6: área = 3·6/2 = **9**. Con integral: ∫₀³ 2x dx = x² evaluado de 0 a 3 = 9.",
+    "tip": "Si la gráfica es una recta, el área bajo la curva es un triángulo o trapecio.",
+    "source": "generada",
+    "verified": true,
+    "check": "3*6/2"
+  },
+  {
+    "id": "cuant-cal-004",
+    "section": "cuantitativo",
+    "topic": "cálculo",
+    "difficulty": 3,
+    "prompt": "El área de un círculo es A = πr². ¿A qué razón cambia el área con respecto al radio cuando r = 5?",
+    "options": [
+      "5π",
+      "25π",
+      "50π",
+      "2π",
+      "10π"
+    ],
+    "answer": 4,
+    "explanation": "dA/dr = 2πr = 2π(5) = **10π**.",
+    "source": "generada",
+    "verified": true,
+    "check": "2*PI*5"
+  },
+  {
+    "id": "cuant-cmp-001",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 1,
+    "prompt": "**Columna A:** 3/4 de 80  \n**Columna B:** 60% de 100",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 2,
+    "explanation": "A: 3/4·80 = 60. B: 0.6·100 = 60. Son **iguales**.",
+    "tip": "Calcula cada columna por separado y compara.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cmp-002",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 2,
+    "prompt": "x > 0  \n**Columna A:** x²  \n**Columna B:** x",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 3,
+    "explanation": "Si x = 2: A = 4 > B = 2. Si x = 1/2: A = 1/4 < B. Como la relación cambia, **no se puede determinar**.",
+    "tip": "Prueba con un número mayor que 1 y con una fracción entre 0 y 1.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cmp-003",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 1,
+    "prompt": "**Columna A:** (−2)³  \n**Columna B:** (−3)²",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 1,
+    "explanation": "A = −8; B = 9. **B es mayor**.",
+    "tip": "Potencia impar de un negativo es negativa; potencia par es positiva.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cmp-004",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 2,
+    "prompt": "**Columna A:** suma de los ángulos interiores de un pentágono  \n**Columna B:** suma de los ángulos interiores de dos triángulos",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 0,
+    "explanation": "Pentágono: (5-2)·180° = 540°. Dos triángulos: 360°. **A es mayor**.",
+    "tip": "Ángulos interiores de un polígono de n lados: (n − 2)·180°.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cmp-005",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 2,
+    "prompt": "x + y = 10 y x - y = 4  \n**Columna A:** x  \n**Columna B:** 2y",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 0,
+    "explanation": "Sumando: 2x = 14 ⇒ x = 7, y = 3. A = 7, B = 6. **A es mayor**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cmp-006",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 3,
+    "prompt": "a y b son enteros con a < b  \n**Columna A:** a²  \n**Columna B:** b²",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 3,
+    "explanation": "Si a = 1, b = 2: B mayor. Si a = −3, b = 1: A mayor. **No se puede determinar**.",
+    "tip": "Con negativos, que a < b no implica que a² < b².",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-con-001",
+    "section": "cuantitativo",
+    "topic": "conjuntos",
+    "difficulty": 2,
+    "prompt": "En un grupo de 60 personas, a 40 les gusta el café, a 30 el té y a 15 ambos. ¿A cuántas no les gusta ninguno de los dos?",
+    "options": [
+      "5",
+      "0",
+      "10",
+      "15",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "n(C ∪ T) = 40 + 30 - 15 = 55. Ninguno: 60 - 55 = **5**.",
+    "tip": "Dibuja el diagrama de Venn: llena primero la intersección.",
+    "source": "generada",
+    "verified": true,
+    "check": "60-(40+30-15)"
+  },
+  {
+    "id": "cuant-con-002",
+    "section": "cuantitativo",
+    "topic": "conjuntos",
+    "difficulty": 2,
+    "prompt": "Con el universo U = {1,2,…,9}, A = {2,4,6,8} y B = {2,3,5,7}, ¿cuántos elementos tiene A ∪ B?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "A∪ B = {2,3,4,5,6,7,8}: **7** elementos (el 2 se cuenta una vez).",
+    "source": "generada",
+    "verified": true,
+    "check": "4+4-1"
+  },
+  {
+    "id": "cuant-con-003",
+    "section": "cuantitativo",
+    "topic": "conjuntos",
+    "difficulty": 1,
+    "prompt": "Con U = {1,2,…,9} y A = {1,3,5,7,9}, ¿cuántos elementos tiene el complemento A'?",
+    "options": [
+      "3",
+      "5",
+      "9",
+      "0",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "A' = {2,4,6,8}: **4** elementos (lo que está en U y no en A).",
+    "source": "generada",
+    "verified": true,
+    "check": "9-5"
+  },
+  {
+    "id": "cuant-cie-001",
+    "section": "cuantitativo",
+    "topic": "ciencias naturales",
+    "difficulty": 1,
+    "prompt": "Un automóvil recorre 120 km en 1.5 horas a velocidad constante. ¿Cuál es su velocidad?",
+    "options": [
+      "60 km/h",
+      "75 km/h",
+      "90 km/h",
+      "180 km/h",
+      "80 km/h"
+    ],
+    "answer": 4,
+    "explanation": "v = d/t = 120/1.5 = **80 km/h**.",
+    "source": "generada",
+    "verified": true,
+    "check": "120/1.5"
+  },
+  {
+    "id": "cuant-cie-002",
+    "section": "cuantitativo",
+    "topic": "ciencias naturales",
+    "difficulty": 1,
+    "prompt": "Una sustancia que acelera una reacción química sin consumirse ni modificar los productos finales se llama:",
+    "options": [
+      "reactivo",
+      "precipitado",
+      "solvente",
+      "inhibidor",
+      "catalizador"
+    ],
+    "answer": 4,
+    "explanation": "El **catalizador** cambia la rapidez de la reacción y se recupera al final. Un inhibidor la frena.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cie-003",
+    "section": "cuantitativo",
+    "topic": "ciencias naturales",
+    "difficulty": 1,
+    "prompt": "¿Cuál de estos materiales es mejor conductor del calor?",
+    "options": [
+      "madera",
+      "vidrio",
+      "plástico",
+      "cobre",
+      "aire"
+    ],
+    "answer": 3,
+    "explanation": "Los **metales** (como el cobre) conducen bien el calor porque tienen electrones libres. Madera, vidrio, plástico y aire son aislantes.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cie-004",
+    "section": "cuantitativo",
+    "topic": "ciencias naturales",
+    "difficulty": 2,
+    "prompt": "En la ecuación balanceada 2H₂ + O₂ → x H₂O, ¿cuánto vale x?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "6",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "Hay 4 H y 2 O a la izquierda; 2H₂O tiene 4 H y 2 O. x = **2**.",
+    "tip": "Balancear = mismo número de átomos de cada elemento en ambos lados.",
+    "source": "generada",
+    "verified": true,
+    "check": "2"
   }
 ]

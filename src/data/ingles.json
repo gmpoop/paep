@@ -523,5 +523,208 @@
     "explanation": "«Although these efforts are small, researchers believe they **can make a real difference if they are adopted widely**.»",
     "source": "generada",
     "verified": true
+  },
+  {
+    "id": "eng-cmp-001",
+    "section": "ingles",
+    "topic": "comparatives and superlatives",
+    "difficulty": 1,
+    "prompt": "Mexico City is ___ than Monterrey.",
+    "options": [
+      "big",
+      "biggest",
+      "more big",
+      "bigger",
+      "most big"
+    ],
+    "answer": 3,
+    "explanation": "Comparativo de adjetivo corto: *big → **bigger*** (+ than).",
+    "tip": "Adjetivo corto: -er / the -est. Largo: more / the most.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-cmp-002",
+    "section": "ingles",
+    "topic": "comparatives and superlatives",
+    "difficulty": 1,
+    "prompt": "This is ___ book I have ever read.",
+    "options": [
+      "the most interesting",
+      "the more interesting",
+      "more interesting",
+      "most interesting than",
+      "the interestingest"
+    ],
+    "answer": 0,
+    "explanation": "Superlativo de adjetivo largo: **the most interesting**.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-cmp-003",
+    "section": "ingles",
+    "topic": "comparatives and superlatives",
+    "difficulty": 2,
+    "prompt": "Her English is ___ than mine.",
+    "options": [
+      "gooder",
+      "more good",
+      "best",
+      "better",
+      "the better"
+    ],
+    "answer": 3,
+    "explanation": "*Good* es irregular: good → **better** → the best.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-cmp-004",
+    "section": "ingles",
+    "topic": "comparatives and superlatives",
+    "difficulty": 2,
+    "prompt": "Of all the candidates, Laura answered ___.",
+    "options": [
+      "more carefully",
+      "most careful",
+      "carefullest",
+      "the more careful",
+      "the most carefully"
+    ],
+    "answer": 4,
+    "explanation": "Superlativo de **adverbio** largo: *the most carefully*.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-fun-001",
+    "section": "ingles",
+    "topic": "function words",
+    "difficulty": 1,
+    "prompt": "I wanted to go, ___ I was too tired.",
+    "options": [
+      "because",
+      "so",
+      "or",
+      "if",
+      "but"
+    ],
+    "answer": 4,
+    "explanation": "**But** expresa contraste (quería ir, pero estaba cansado).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-fun-002",
+    "section": "ingles",
+    "topic": "function words",
+    "difficulty": 2,
+    "prompt": "The manager, ___ office is on the third floor, will see you now.",
+    "options": [
+      "who",
+      "whom",
+      "which",
+      "whose",
+      "that"
+    ],
+    "answer": 3,
+    "explanation": "**Whose** indica posesión (la oficina del gerente).",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-fun-003",
+    "section": "ingles",
+    "topic": "function words",
+    "difficulty": 2,
+    "prompt": "___ it was raining, they played the match.",
+    "options": [
+      "Despite",
+      "Because",
+      "However",
+      "Although",
+      "Unless"
+    ],
+    "answer": 3,
+    "explanation": "**Although** + oración (sujeto + verbo). *Despite* va seguido de sustantivo o -ing.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-101",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "passage": "Remote learning platforms have grown rapidly over the last decade. Supporters argue that they make education more accessible, since students can study at their own pace and from any location. However, research shows that completion rates for online courses are often lower than for traditional classes. Experts suggest that combining online materials with regular live sessions may help students stay motivated.",
+    "options": [
+      "Online courses are better than traditional classes.",
+      "Live sessions should replace online materials.",
+      "Students do not like studying at their own pace.",
+      "Remote learning platforms have stopped growing.",
+      "Remote learning is accessible but faces motivation and completion challenges."
+    ],
+    "answer": 4,
+    "explanation": "The text presents an advantage (**accessibility**) and a problem (**lower completion**), plus a suggestion.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-102",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 2,
+    "prompt": "According to the passage, what is a problem with online courses?",
+    "passage": "Remote learning platforms have grown rapidly over the last decade. Supporters argue that they make education more accessible, since students can study at their own pace and from any location. However, research shows that completion rates for online courses are often lower than for traditional classes. Experts suggest that combining online materials with regular live sessions may help students stay motivated.",
+    "options": [
+      "They are too expensive.",
+      "They require travel.",
+      "Their completion rates are often lower.",
+      "They have too many live sessions.",
+      "They are not accessible."
+    ],
+    "answer": 2,
+    "explanation": "«completion rates for online courses are often **lower**».",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-103",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 2,
+    "prompt": "The word «However» in the passage introduces:",
+    "passage": "Remote learning platforms have grown rapidly over the last decade. Supporters argue that they make education more accessible, since students can study at their own pace and from any location. However, research shows that completion rates for online courses are often lower than for traditional classes. Experts suggest that combining online materials with regular live sessions may help students stay motivated.",
+    "options": [
+      "an example",
+      "a conclusion",
+      "a definition",
+      "a contrast",
+      "a cause"
+    ],
+    "answer": 3,
+    "explanation": "*However* = sin embargo: introduce un **contraste** con lo anterior.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "eng-rea-104",
+    "section": "ingles",
+    "topic": "reading comprehension",
+    "difficulty": 3,
+    "prompt": "What do experts recommend?",
+    "passage": "Remote learning platforms have grown rapidly over the last decade. Supporters argue that they make education more accessible, since students can study at their own pace and from any location. However, research shows that completion rates for online courses are often lower than for traditional classes. Experts suggest that combining online materials with regular live sessions may help students stay motivated.",
+    "options": [
+      "Eliminating online courses.",
+      "Studying only at one's own pace.",
+      "Reducing the number of students.",
+      "Using only traditional classes.",
+      "Combining online materials with regular live sessions."
+    ],
+    "answer": 4,
+    "explanation": "«combining online materials with regular **live sessions** may help students stay motivated».",
+    "source": "generada",
+    "verified": true
   }
 ]

@@ -10,6 +10,7 @@ import { Review } from './pages/Review'
 import { Simulacro } from './pages/Simulacro'
 import { Weakness } from './pages/Weakness'
 import { Formulario } from './pages/Formulario'
+import { Guia } from './pages/Guia'
 import { Settings } from './pages/Settings'
 import { Progress } from './pages/Progress'
 import { Errors } from './pages/Errors'
@@ -38,6 +39,8 @@ function Page({ path, params }: { path: string; params: URLSearchParams }) {
       return <Errors />
     case 'formulario':
       return <Formulario />
+    case 'guia':
+      return <Guia />
     case 'ajustes':
       return <Settings />
     default:
@@ -52,6 +55,7 @@ function BottomNav({ path }: { path: string }) {
     { to: '', label: 'Inicio', icon: 'home' },
     { to: 'errores', label: 'Errores', icon: 'repeat', badge: reviewN },
     { to: 'progreso', label: 'Progreso', icon: 'chart', also: ['debilidades'] },
+    { to: 'guia', label: 'Guía', icon: 'info' },
     { to: 'formulario', label: 'Formulario', icon: 'book' },
     { to: 'ajustes', label: 'Ajustes', icon: 'gear' },
   ]

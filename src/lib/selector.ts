@@ -90,7 +90,23 @@ export function reviewQueue(pool: Question[], review: Record<string, number>): Q
   return groupPassages(shuffle(pool.filter((q) => q.id in review)))
 }
 
-/** Selección aleatoria para un bloque del simulacro, prefiriendo mezcla de temas. */
-export function simulacroBlock(pool: Question[], section: Section, n: number): Question[] {
-  return groupPassages(shuffle(pool.filter((q) => q.section === section))).slice(0, n)
+/** Preguntas que puede usar un bloque del simulacro (sección + filtro de temas). */
+export function blockPool(pool: Question[], b: { section: Section; topics?: string[]; exclude?: string[] }): Question[] {
+  return pool.filter(
+    (q) => q.section === b.section && (!b.topics || b.topics.includes(q.topic)) && !(b.exclude ?? []).includes(q.topic),
+  )
+}
+
+/**
+ * Selección aleatoria para un bloque del simulacro. `used` evita repetir preguntas
+ * entre bloques de la misma sección (y se actualiza con las elegidas).
+ */
+export function simulacroBlock(
+  pool: Question[],
+  b: { section: Section; questions: number; topics?: string[]; exclude?: string[] },
+  used: Set<string> = new Set(),
+): Question[] {
+  const picked = groupPassages(shuffle(blockPool(pool, b).filter((q) => !used.has(q.id)))).slice(0, b.questions)
+  for (const q of picked) used.add(q.id)
+  return picked
 }
