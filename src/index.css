@@ -62,3 +62,8 @@ button:not(:disabled), a, summary { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Aprende fácil: soluciones plegables dentro de las lecciones */
+.md details { @apply my-2 rounded-xl border border-slate-200 bg-white px-3 py-2 dark:border-slate-800 dark:bg-slate-900; }
+.md summary { @apply font-semibold text-indigo-600 dark:text-indigo-400; }
+.md details[open] summary { @apply mb-1; }

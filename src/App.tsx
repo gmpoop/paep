@@ -11,6 +11,7 @@ import { Simulacro } from './pages/Simulacro'
 import { Weakness } from './pages/Weakness'
 import { Formulario } from './pages/Formulario'
 import { Guia } from './pages/Guia'
+import { Aprende } from './pages/Aprende'
 import { Settings } from './pages/Settings'
 import { Progress } from './pages/Progress'
 import { Errors } from './pages/Errors'
@@ -39,6 +40,8 @@ function Page({ path, params }: { path: string; params: URLSearchParams }) {
       return <Errors />
     case 'formulario':
       return <Formulario />
+    case 'aprende':
+      return <Aprende key={params.get('tema') ?? ''} tema={params.get('tema') ?? undefined} />
     case 'guia':
       return <Guia />
     case 'ajustes':
@@ -56,7 +59,7 @@ function BottomNav({ path }: { path: string }) {
     { to: 'errores', label: 'Errores', icon: 'repeat', badge: reviewN },
     { to: 'progreso', label: 'Progreso', icon: 'chart', also: ['debilidades'] },
     { to: 'guia', label: 'Guía', icon: 'info' },
-    { to: 'formulario', label: 'Formulario', icon: 'book' },
+    { to: 'formulario', label: 'Formulario', icon: 'book', also: ['aprende'] },
     { to: 'ajustes', label: 'Ajustes', icon: 'gear' },
   ]
   return (

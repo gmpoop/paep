@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { Question } from '../types'
 import { sectionName } from '../types'
 import { Md } from '../lib/markdown'
+import { LESSON_BY_TOPIC } from '../data/aprende'
 import { OptionButton, type OptionState } from './OptionButton'
 
 export function QuestionCard({
@@ -28,6 +29,7 @@ export function QuestionCard({
     return 'dim'
   }
   const correct = revealed && selected === q.answer
+  const lesson = q.section === 'cuantitativo' ? LESSON_BY_TOPIC.get(q.topic) : undefined
 
   // Al revelar, lleva la explicación a la vista (en el celular queda debajo de las opciones).
   useEffect(() => {
@@ -89,6 +91,12 @@ export function QuestionCard({
                 <span className="font-semibold">💡 Tip: </span>
                 <Md text={q.tip} inline />
               </p>
+            )}
+            {lesson && (
+              <details className="mt-3 rounded-xl border border-slate-200 bg-white/70 px-3 py-2 dark:border-slate-700 dark:bg-slate-900/60">
+                <summary className="font-semibold text-indigo-600 dark:text-indigo-400">🧠 Entender la fórmula: {lesson.title}</summary>
+                <Md text={lesson.body} className="aprende mt-2 leading-relaxed" />
+              </details>
             )}
             <p className="mt-2 text-xs text-slate-400">Fuente: {q.source}</p>
           </div>

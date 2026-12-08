@@ -165,3 +165,16 @@ describe('simulacro (estructura oficial PAEP-AD)', () => {
     expect(new Set(ids).size).toBe(ids.length)
   })
 })
+
+describe('Aprende fácil', () => {
+  it('cada tema cuantitativo del banco tiene su lección y cada lección apunta a un tema real', async () => {
+    const { LESSONS, LESSON_BY_TOPIC } = await import('../src/data/aprende')
+    const topics = new Set(ALL_QUESTIONS.filter((q) => q.section === 'cuantitativo').map((q) => q.topic))
+    for (const t of topics) expect(LESSON_BY_TOPIC.has(t), t).toBe(true)
+    for (const l of LESSONS) {
+      if (l.topic) expect(topics.has(l.topic), l.id).toBe(true)
+      expect(l.body.length).toBeGreaterThan(200)
+    }
+    expect(new Set(LESSONS.map((l) => l.id)).size).toBe(LESSONS.length)
+  })
+})
