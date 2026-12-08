@@ -55,6 +55,7 @@ export function Home() {
     else if (k === 'm') navigate('practica')
     else if (k === 'p') navigate('progreso')
     else if (k === 'g') navigate('guia')
+    else if (k === 'a') navigate('aprende')
   })
 
   const lastLabel = isNew
@@ -184,6 +185,7 @@ export function Home() {
           Modos
         </h2>
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          <ModeLink to="aprende" k="A" icon="🧠" title="Aprende fácil · Cuantitativo" sub="Cada fórmula explicada, con los ejercicios resueltos" />
           <ModeLink to="simulacro" k="S" icon="⏱️" title="Simulacro" sub="Cronometrado, por bloques" />
           <ModeLink to="repaso" k="R" icon="🔁" title="Repaso de errores" sub={reviewCount ? `${reviewCount} pendiente${reviewCount === 1 ? '' : 's'}` : 'Nada pendiente 🎉'} />
           <ModeLink to="errores" icon="📖" title="Leer mis errores" sub="Respuestas y explicaciones, sin contestar" />

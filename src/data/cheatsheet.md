@@ -1,6 +1,8 @@
 # Formulario y reglas
 
 > Repaso rápido. Pulsa **Esc** para volver al inicio.
+>
+> ¿Una fórmula no te queda clara? Ábrela explicada paso a paso en [🧠 Aprende fácil](#/aprende).
 
 ## Porcentajes
 

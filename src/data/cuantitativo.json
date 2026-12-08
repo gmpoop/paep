@@ -1085,5 +1085,619 @@
     "source": "generada",
     "verified": true,
     "check": "2"
+  },
+  {
+    "id": "cuant-por-101",
+    "section": "cuantitativo",
+    "topic": "porcentajes",
+    "difficulty": 3,
+    "prompt": "El precio de un artículo sube 25% y después baja 20%. ¿Cuál es el cambio neto respecto al precio original?",
+    "options": [
+      "0%",
+      "5%",
+      "−5%",
+      "45%",
+      "−4%"
+    ],
+    "answer": 0,
+    "explanation": "Los cambios sucesivos se multiplican: 1.25 × 0.80 = **1.00**. Quedó igual: cambio de **0%**. Sumar +25 − 20 = 5% es la trampa.",
+    "tip": "Cambios sucesivos: multiplica los factores (1 + p/100).",
+    "source": "generada",
+    "verified": true,
+    "check": "(1.25*0.8-1)*100"
+  },
+  {
+    "id": "cuant-por-102",
+    "section": "cuantitativo",
+    "topic": "porcentajes",
+    "difficulty": 3,
+    "prompt": "Después de un descuento del 20%, una laptop cuesta $9,600. ¿Cuál era su precio original?",
+    "options": [
+      "$12,500",
+      "$12,000",
+      "$11,520",
+      "$11,600",
+      "$10,000"
+    ],
+    "answer": 1,
+    "explanation": "Pagas el 80%: 0.80 × P = 9,600 → P = 9,600 ÷ 0.80 = **$12,000**. $11,520 sale de sumarle 20% a 9,600, pero ese 20% es del precio original, no del final.",
+    "tip": "Si a es el p% de N, N = a ÷ (p/100).",
+    "source": "generada",
+    "verified": true,
+    "check": "9600/0.8"
+  },
+  {
+    "id": "cuant-por-103",
+    "section": "cuantitativo",
+    "topic": "porcentajes",
+    "difficulty": 3,
+    "prompt": "El precio de un boleto pasó de $250 a $340. ¿En qué porcentaje aumentó?",
+    "options": [
+      "34%",
+      "30%",
+      "36%",
+      "26.5%",
+      "90%"
+    ],
+    "answer": 2,
+    "explanation": "Cambio = 340 − 250 = 90. Comparado con el inicial: 90 ÷ 250 = 0.36 → **36%**. 26.5% divide entre el final (90 ÷ 340).",
+    "tip": "Cambio % = (final − inicial) ÷ inicial × 100.",
+    "source": "generada",
+    "verified": true,
+    "check": "(340-250)/250*100"
+  },
+  {
+    "id": "cuant-raz-101",
+    "section": "cuantitativo",
+    "topic": "razones y proporciones",
+    "difficulty": 3,
+    "prompt": "Se reparten $4,500 entre tres hermanos en razón 2 : 3 : 4. ¿Cuánto recibe el que más recibe?",
+    "options": [
+      "$1,800",
+      "$2,250",
+      "$1,000",
+      "$2,000",
+      "$1,500"
+    ],
+    "answer": 3,
+    "explanation": "Partes: 2 + 3 + 4 = 9. Cada parte vale 4,500 ÷ 9 = 500. El mayor recibe 4 × 500 = **$2,000**.",
+    "tip": "Reparto en razón: cada parte = total ÷ suma de la razón.",
+    "source": "generada",
+    "verified": true,
+    "check": "4500/9*4"
+  },
+  {
+    "id": "cuant-raz-102",
+    "section": "cuantitativo",
+    "topic": "razones y proporciones",
+    "difficulty": 3,
+    "prompt": "8 obreros construyen un muro en 15 días trabajando 6 horas diarias. ¿Cuántos días tardarán 10 obreros trabajando 8 horas diarias?",
+    "options": [
+      "12 días",
+      "10 días",
+      "15 días",
+      "8 días",
+      "9 días"
+    ],
+    "answer": 4,
+    "explanation": "El trabajo total se conserva: 8 × 15 × 6 = 720 horas-obrero. Con 10 obreros a 8 h: 720 ÷ (10 × 8) = **9 días**. Más obreros y más horas → menos días (inversa).",
+    "tip": "Proporción inversa compuesta: el producto de todas las cantidades es constante.",
+    "source": "generada",
+    "verified": true,
+    "check": "8*15*6/(10*8)"
+  },
+  {
+    "id": "cuant-ecu-101",
+    "section": "cuantitativo",
+    "topic": "ecuaciones",
+    "difficulty": 3,
+    "prompt": "Resuelve: 2/(x − 1) = 3/(x + 2)",
+    "options": [
+      "x = 7",
+      "x = 5",
+      "x = −7",
+      "x = 1",
+      "x = 3"
+    ],
+    "answer": 0,
+    "explanation": "Multiplica en cruz: 2(x + 2) = 3(x − 1) → 2x + 4 = 3x − 3 → **x = 7**. Comprueba: 2/6 = 3/9 = 1/3 ✔",
+    "tip": "Fracción = fracción: multiplica en cruz para quitar denominadores.",
+    "source": "generada",
+    "verified": true,
+    "check": "(2*2+3*1)/(3-2)"
+  },
+  {
+    "id": "cuant-ecu-102",
+    "section": "cuantitativo",
+    "topic": "ecuaciones",
+    "difficulty": 3,
+    "prompt": "¿Cuál es la suma de las soluciones de 2x² − 10x + 12 = 0?",
+    "options": [
+      "1",
+      "5",
+      "6",
+      "−5",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Divide entre 2: x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 y x = 3. Suma = **5**. Atajo: la suma de soluciones de ax² + bx + c = 0 es −b/a = 10/2.",
+    "tip": "Suma de raíces = −b/a; producto = c/a.",
+    "source": "generada",
+    "verified": true,
+    "check": "10/2"
+  },
+  {
+    "id": "cuant-ecu-103",
+    "section": "cuantitativo",
+    "topic": "ecuaciones",
+    "difficulty": 3,
+    "prompt": "El producto de dos números enteros positivos consecutivos es 132. ¿Cuál es el mayor?",
+    "options": [
+      "66",
+      "14",
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "x(x + 1) = 132 → x² + x − 132 = 0 → (x + 12)(x − 11) = 0 → x = 11. Los números son 11 y 12; el mayor es **12**. Atajo: √132 ≈ 11.5, así que son 11 y 12.",
+    "tip": "Consecutivos: x y x + 1. Para el producto, busca cerca de la raíz cuadrada.",
+    "source": "generada",
+    "verified": true,
+    "check": "(-1+sqrt(1+4*132))/2+1"
+  },
+  {
+    "id": "cuant-sis-101",
+    "section": "cuantitativo",
+    "topic": "sistemas de ecuaciones",
+    "difficulty": 3,
+    "prompt": "En una granja hay gallinas y conejos: en total 50 cabezas y 140 patas. ¿Cuántos conejos hay?",
+    "options": [
+      "25",
+      "35",
+      "15",
+      "20",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "g + c = 50 y 2g + 4c = 140. Si todos fueran gallinas habría 100 patas; sobran 40, y cada conejo aporta 2 patas más: 40 ÷ 2 = **20 conejos** (30 gallinas).",
+    "tip": "Atajo 'todos iguales': supón que todos son del tipo barato y reparte la diferencia.",
+    "source": "generada",
+    "verified": true,
+    "check": "(140-2*50)/2"
+  },
+  {
+    "id": "cuant-sis-102",
+    "section": "cuantitativo",
+    "topic": "sistemas de ecuaciones",
+    "difficulty": 3,
+    "prompt": "3 cuadernos y 2 plumas cuestan $85; 2 cuadernos y 3 plumas cuestan $75. ¿Cuánto cuesta una pluma?",
+    "options": [
+      "$21",
+      "$15",
+      "$10",
+      "$12",
+      "$11"
+    ],
+    "answer": 4,
+    "explanation": "3c + 2p = 85 y 2c + 3p = 75. Multiplica la 1ª por 2 y la 2ª por 3: 6c + 4p = 170 y 6c + 9p = 225. Resta: 5p = 55 → **p = $11** (y c = $21, que es la trampa).",
+    "tip": "Eliminación: iguala los coeficientes de una letra y resta.",
+    "source": "generada",
+    "verified": true,
+    "check": "(3*75-2*85)/5"
+  },
+  {
+    "id": "cuant-exp-101",
+    "section": "cuantitativo",
+    "topic": "exponentes y radicales",
+    "difficulty": 3,
+    "prompt": "Simplifica: (2³ · 4²) ÷ 8²",
+    "options": [
+      "2",
+      "4",
+      "1/2",
+      "8",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Todo en base 2: 4² = 2⁴ y 8² = 2⁶. Entonces 2³ · 2⁴ ÷ 2⁶ = 2³⁺⁴⁻⁶ = 2¹ = **2**.",
+    "tip": "Convierte todo a la misma base y suma/resta exponentes.",
+    "source": "generada",
+    "verified": true,
+    "check": "(2**3*4**2)/8**2"
+  },
+  {
+    "id": "cuant-exp-102",
+    "section": "cuantitativo",
+    "topic": "exponentes y radicales",
+    "difficulty": 3,
+    "prompt": "Si 3^(x + 1) = 81, ¿cuánto vale x?",
+    "options": [
+      "26",
+      "3",
+      "4",
+      "27",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "81 = 3⁴, así que 3^(x + 1) = 3⁴ → x + 1 = 4 → **x = 3**. 4 es el exponente completo, no x.",
+    "tip": "Misma base en ambos lados → iguala los exponentes.",
+    "source": "generada",
+    "verified": true,
+    "check": "log(81)/log(3)-1"
+  },
+  {
+    "id": "cuant-exp-103",
+    "section": "cuantitativo",
+    "topic": "exponentes y radicales",
+    "difficulty": 3,
+    "prompt": "¿Cuánto es √72 + √32?",
+    "options": [
+      "12√2",
+      "6√2",
+      "10√2",
+      "√104",
+      "8√2"
+    ],
+    "answer": 2,
+    "explanation": "√72 = √(36·2) = 6√2 y √32 = √(16·2) = 4√2. Suman 6√2 + 4√2 = **10√2**. √104 suma lo de dentro: √a + √b ≠ √(a + b).",
+    "tip": "Saca el cuadrado perfecto de cada raíz; solo se suman raíces iguales.",
+    "source": "generada",
+    "verified": true,
+    "check": "sqrt(72)+sqrt(32)"
+  },
+  {
+    "id": "cuant-geo-101",
+    "section": "cuantitativo",
+    "topic": "geometría",
+    "difficulty": 3,
+    "prompt": "Un rectángulo tiene perímetro 34 cm y diagonal 13 cm. ¿Cuál es su área?",
+    "options": [
+      "30 cm²",
+      "120 cm²",
+      "65 cm²",
+      "60 cm²",
+      "72 cm²"
+    ],
+    "answer": 3,
+    "explanation": "l + a = 17 y l² + a² = 13² = 169. Como (l + a)² = l² + 2la + a²: 289 = 169 + 2·área → área = 120 ÷ 2 = **60 cm²** (lados 12 y 5: terna 5-12-13).",
+    "tip": "Combina Pitágoras con (a + b)² = a² + 2ab + b².",
+    "source": "generada",
+    "verified": true,
+    "check": "(17**2-169)/2"
+  },
+  {
+    "id": "cuant-geo-102",
+    "section": "cuantitativo",
+    "topic": "geometría",
+    "difficulty": 3,
+    "prompt": "Si el radio de un círculo aumenta 50%, ¿en qué porcentaje aumenta su área?",
+    "options": [
+      "50%",
+      "100%",
+      "150%",
+      "225%",
+      "125%"
+    ],
+    "answer": 4,
+    "explanation": "El área depende de r²: (1.5)² = 2.25. El área nueva es 225% de la original, o sea aumenta **125%**. 225% es el área total, no el aumento.",
+    "tip": "Escalar longitudes × k → áreas × k².",
+    "source": "generada",
+    "verified": true,
+    "check": "(1.5**2-1)*100"
+  },
+  {
+    "id": "cuant-geo-103",
+    "section": "cuantitativo",
+    "topic": "geometría",
+    "difficulty": 3,
+    "prompt": "¿Cuánto mide cada ángulo interior de un hexágono regular?",
+    "options": [
+      "120°",
+      "108°",
+      "135°",
+      "720°",
+      "60°"
+    ],
+    "answer": 0,
+    "explanation": "Suma interior: (6 − 2) × 180° = 720°. Son 6 ángulos iguales: 720° ÷ 6 = **120°**. 108° es el del pentágono.",
+    "tip": "Suma interior = (n − 2) · 180°; regular: divide entre n.",
+    "source": "generada",
+    "verified": true,
+    "check": "(6-2)*180/6"
+  },
+  {
+    "id": "cuant-geo-104",
+    "section": "cuantitativo",
+    "topic": "geometría",
+    "difficulty": 3,
+    "prompt": "¿Cuál es el volumen de un cono de radio 3 cm y altura 4 cm?",
+    "options": [
+      "24π cm³",
+      "12π cm³",
+      "36π cm³",
+      "15π cm³",
+      "4π cm³"
+    ],
+    "answer": 1,
+    "explanation": "V = (π r² h) ÷ 3 = (π · 9 · 4) ÷ 3 = **12π cm³**. 36π es el cilindro (olvida dividir entre 3).",
+    "tip": "Cono y pirámide: un tercio del cilindro o prisma.",
+    "source": "generada",
+    "verified": true,
+    "check": "PI*9*4/3"
+  },
+  {
+    "id": "cuant-est-101",
+    "section": "cuantitativo",
+    "topic": "estadística",
+    "difficulty": 3,
+    "prompt": "El promedio de 6 números es 15. Se agregan dos números y el promedio sube a 17. ¿Cuál es el promedio de los dos números agregados?",
+    "options": [
+      "19",
+      "21",
+      "23",
+      "46",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "Suma inicial: 6 × 15 = 90. Suma final: 8 × 17 = 136. Los dos nuevos suman 136 − 90 = 46, y su promedio es 46 ÷ 2 = **23**.",
+    "tip": "Promedios: trabaja con sumas (suma = media × n).",
+    "source": "generada",
+    "verified": true,
+    "check": "(17*8-15*6)/2"
+  },
+  {
+    "id": "cuant-est-102",
+    "section": "cuantitativo",
+    "topic": "estadística",
+    "difficulty": 3,
+    "prompt": "Un grupo de 20 alumnos tiene promedio 7 y otro de 30 alumnos tiene promedio 8. ¿Cuál es el promedio de los 50 alumnos?",
+    "options": [
+      "7.4",
+      "7.8",
+      "8",
+      "7.6",
+      "7.5"
+    ],
+    "answer": 3,
+    "explanation": "Suma total: 20 × 7 + 30 × 8 = 140 + 240 = 380. Promedio: 380 ÷ 50 = **7.6**. 7.5 promedia los promedios sin pesar el tamaño de cada grupo.",
+    "tip": "Promedio ponderado: suma de (media × n) ÷ total de personas.",
+    "source": "generada",
+    "verified": true,
+    "check": "(20*7+30*8)/50"
+  },
+  {
+    "id": "cuant-pro-101",
+    "section": "cuantitativo",
+    "topic": "probabilidad",
+    "difficulty": 3,
+    "prompt": "Se lanzan dos dados. ¿Cuál es la probabilidad de que la suma sea 8?",
+    "options": [
+      "1/6",
+      "1/9",
+      "7/36",
+      "1/12",
+      "5/36"
+    ],
+    "answer": 4,
+    "explanation": "Hay 6 × 6 = 36 resultados. Suman 8: (2,6), (3,5), (4,4), (5,3), (6,2) → 5 casos. P = **5/36**.",
+    "tip": "Dos dados: 36 casos; cuenta los pares ordenados.",
+    "source": "generada",
+    "verified": true,
+    "check": "5/36"
+  },
+  {
+    "id": "cuant-pro-102",
+    "section": "cuantitativo",
+    "topic": "probabilidad",
+    "difficulty": 3,
+    "prompt": "Una bolsa tiene 4 canicas rojas y 6 azules. Se sacan 2 sin reemplazo. ¿Cuál es la probabilidad de que ambas sean azules?",
+    "options": [
+      "1/3",
+      "9/25",
+      "3/5",
+      "2/15",
+      "1/2"
+    ],
+    "answer": 0,
+    "explanation": "Primera azul: 6/10. Quedan 5 azules de 9: 5/9. P = 6/10 × 5/9 = 30/90 = **1/3**. 9/25 sería con reemplazo (6/10 × 6/10).",
+    "tip": "Sin reemplazo: baja el total (y los favorables) en la segunda extracción.",
+    "source": "generada",
+    "verified": true,
+    "check": "6/10*5/9"
+  },
+  {
+    "id": "cuant-pro-103",
+    "section": "cuantitativo",
+    "topic": "probabilidad",
+    "difficulty": 3,
+    "prompt": "Se lanza un dado dos veces. ¿Cuál es la probabilidad de obtener al menos un 6?",
+    "options": [
+      "25/36",
+      "11/36",
+      "1/3",
+      "1/6",
+      "10/36"
+    ],
+    "answer": 1,
+    "explanation": "Lo contrario: ningún 6 = 5/6 × 5/6 = 25/36. Entonces P = 1 − 25/36 = **11/36**. 1/3 (1/6 + 1/6) cuenta dos veces el caso (6, 6).",
+    "tip": "'Al menos uno' = 1 − P(ninguno).",
+    "source": "generada",
+    "verified": true,
+    "check": "1-(5/6)**2"
+  },
+  {
+    "id": "cuant-txt-101",
+    "section": "cuantitativo",
+    "topic": "problemas con texto",
+    "difficulty": 3,
+    "prompt": "Un tren sale a 80 km/h. Una hora después sale otro del mismo punto, en la misma dirección, a 120 km/h. ¿Cuántas horas tarda el segundo en alcanzar al primero?",
+    "options": [
+      "4 h",
+      "2.5 h",
+      "2 h",
+      "3 h",
+      "1.5 h"
+    ],
+    "answer": 2,
+    "explanation": "Ventaja del primero: 80 km. El segundo se acerca a 120 − 80 = 40 km/h. Tiempo: 80 ÷ 40 = **2 h**.",
+    "tip": "Alcance: ventaja ÷ (diferencia de velocidades).",
+    "source": "generada",
+    "verified": true,
+    "check": "80/(120-80)"
+  },
+  {
+    "id": "cuant-txt-102",
+    "section": "cuantitativo",
+    "topic": "problemas con texto",
+    "difficulty": 3,
+    "prompt": "Una llave llena un tanque en 6 h y un desagüe lo vacía en 9 h. Si ambos están abiertos, ¿en cuánto tiempo se llena el tanque vacío?",
+    "options": [
+      "3 h",
+      "3.6 h",
+      "12 h",
+      "18 h",
+      "15 h"
+    ],
+    "answer": 3,
+    "explanation": "Por hora: llena 1/6 y vacía 1/9. Neto: 1/6 − 1/9 = 3/18 − 2/18 = 1/18 del tanque por hora → **18 h**. 3.6 h suma en vez de restar.",
+    "tip": "Trabajo conjunto: lo que vacía se resta, 1/T = 1/t₁ − 1/t₂.",
+    "source": "generada",
+    "verified": true,
+    "check": "1/(1/6-1/9)"
+  },
+  {
+    "id": "cuant-txt-103",
+    "section": "cuantitativo",
+    "topic": "problemas con texto",
+    "difficulty": 3,
+    "prompt": "¿Cuántos litros de agua hay que agregar a 12 L de una solución al 40% para que quede al 30%?",
+    "options": [
+      "3 L",
+      "6 L",
+      "8 L",
+      "2 L",
+      "4 L"
+    ],
+    "answer": 4,
+    "explanation": "Sustancia pura: 12 × 0.40 = 4.8 L, y no cambia al agregar agua. 4.8 = 0.30 × (12 + x) → 12 + x = 16 → **x = 4 L**.",
+    "tip": "Mezclas: la cantidad de sustancia pura se conserva.",
+    "source": "generada",
+    "verified": true,
+    "check": "12*0.4/0.3-12"
+  },
+  {
+    "id": "cuant-cal-101",
+    "section": "cuantitativo",
+    "topic": "cálculo",
+    "difficulty": 3,
+    "prompt": "Si f(x) = x³ − 6x², ¿cuánto vale f′(1)?",
+    "options": [
+      "−9",
+      "−3",
+      "−5",
+      "9",
+      "−15"
+    ],
+    "answer": 0,
+    "explanation": "Deriva cada término: x³ → 3x², −6x² → −12x. f′(x) = 3x² − 12x. En x = 1: 3 − 12 = **−9**. −5 es f(1), no la derivada.",
+    "tip": "Derivada de axⁿ = a·n·xⁿ⁻¹.",
+    "source": "generada",
+    "verified": true,
+    "check": "3*1**2-12*1"
+  },
+  {
+    "id": "cuant-cal-102",
+    "section": "cuantitativo",
+    "topic": "cálculo",
+    "difficulty": 3,
+    "prompt": "¿Cuál es el valor mínimo de f(x) = x² − 8x + 20?",
+    "options": [
+      "8",
+      "4",
+      "20",
+      "−4",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Vértice en x = −b/2a = 8/2 = 4 (o f′(x) = 2x − 8 = 0). f(4) = 16 − 32 + 20 = **4**. 4 coincide también con x, pero lo que se pide es el valor de f.",
+    "tip": "Mínimo de ax² + bx + c (a > 0): evalúa en x = −b/2a.",
+    "source": "generada",
+    "verified": true,
+    "check": "4**2-8*4+20"
+  },
+  {
+    "id": "cuant-con-101",
+    "section": "cuantitativo",
+    "topic": "conjuntos",
+    "difficulty": 3,
+    "prompt": "De 100 estudiantes, 50 hablan inglés, 45 francés y 20 ninguno de los dos. ¿Cuántos hablan solo inglés?",
+    "options": [
+      "30",
+      "45",
+      "35",
+      "50",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Al menos uno: 100 − 20 = 80. Ambos: 50 + 45 − 80 = 15. Solo inglés: 50 − 15 = **35**.",
+    "tip": "Llena el Venn del centro hacia afuera.",
+    "source": "generada",
+    "verified": true,
+    "check": "50-(50+45-80)"
+  },
+  {
+    "id": "cuant-cmp-101",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 3,
+    "prompt": "x < 0  \n**Columna A:** x³  \n**Columna B:** x²",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 1,
+    "explanation": "Si x es negativo, x³ es negativo (potencia impar) y x² es positivo (potencia par). Por ejemplo x = −1: A = −1, B = 1. Siempre **B es mayor**.",
+    "tip": "Signos: negativo a potencia impar es negativo; a potencia par, positivo.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cmp-102",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 3,
+    "prompt": "**Columna A:** 2⁵⁰ + 2⁵⁰  \n**Columna B:** 2⁵¹",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 2,
+    "explanation": "2⁵⁰ + 2⁵⁰ = 2 · 2⁵⁰ = 2⁵¹. **Son iguales**. 2¹⁰⁰ sería multiplicar, no sumar.",
+    "tip": "Sumar dos potencias iguales = multiplicar por 2: aⁿ + aⁿ = 2aⁿ.",
+    "source": "generada",
+    "verified": true
+  },
+  {
+    "id": "cuant-cmp-103",
+    "section": "cuantitativo",
+    "topic": "comparación de cantidades",
+    "difficulty": 3,
+    "prompt": "0 < x < 1  \n**Columna A:** √x  \n**Columna B:** x",
+    "options": [
+      "La cantidad de la columna A es mayor",
+      "La cantidad de la columna B es mayor",
+      "Ambas cantidades son iguales",
+      "No se puede determinar con la información dada"
+    ],
+    "answer": 0,
+    "explanation": "Entre 0 y 1, sacar raíz hace al número **más grande**: x = 1/4 → √x = 1/2 > 1/4. Pasa con cualquier x entre 0 y 1: **A es mayor**.",
+    "tip": "Entre 0 y 1: elevar al cuadrado achica, sacar raíz agranda.",
+    "source": "generada",
+    "verified": true
   }
 ]
