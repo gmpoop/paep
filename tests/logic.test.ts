@@ -130,6 +130,40 @@ describe('selector', () => {
     for (const x of q) expect(seenIds).not.toContain(x.id)
   })
 
+  it('una no vista siempre sale antes que cualquier vista (también con pasajes)', () => {
+    const pool = ALL_QUESTIONS.filter((q) => q.section === 'verbal')
+    // Ve la mitad de cada pasaje y la mitad de las sueltas.
+    const seenIds = pool.filter((_, i) => i % 2 === 0).map((q) => q.id)
+    const seen = new Set(seenIds)
+    for (let r = 0; r < 20; r++) {
+      const q = practiceQueue(pool, seenIds.map((id) => att(id, true)), { limit: 999 })
+      const firstSeen = q.findIndex((x) => seen.has(x.id))
+      expect(q.slice(firstSeen).some((x) => !seen.has(x.id))).toBe(false)
+      expect(firstSeen).toBe(pool.length - seenIds.length)
+    }
+  })
+
+  it('con todo visto, repite primero falladas y luego las vistas hace más tiempo', () => {
+    const pool = ALL_QUESTIONS.filter((q) => q.section === 'cuantitativo').slice(0, 4)
+    const [a, b, c, d] = pool.map((q) => q.id)
+    const attempts = [
+      att(a, true, '2026-12-01T10:00:00Z'),
+      att(b, true, '2026-12-05T10:00:00Z'),
+      att(c, false, '2026-12-06T10:00:00Z'),
+      att(d, true, '2026-12-03T10:00:00Z'),
+    ]
+    expect(practiceQueue(pool, attempts, { limit: 4 }).map((q) => q.id)).toEqual([c, a, d, b])
+  })
+
+  it('el simulacro usa primero preguntas no vistas', () => {
+    const b = SIMULACRO.find((x) => x.section === 'cuantitativo')!
+    const all = blockPool(ALL_QUESTIONS, b)
+    const unseen = all.slice(0, b.questions).map((q) => q.id)
+    const attempts = all.slice(b.questions).map((q) => att(q.id, true))
+    const ids = simulacroBlock(ALL_QUESTIONS, b, new Set(), attempts).map((q) => q.id)
+    expect(ids.sort()).toEqual([...unseen].sort())
+  })
+
   it('las preguntas de un mismo pasaje salen juntas', () => {
     const withPassage = ALL_QUESTIONS.filter((q) => q.passage)
     const out = groupPassages([...withPassage].reverse())

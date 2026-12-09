@@ -61,7 +61,7 @@ function loadRun(): Run | null {
 }
 
 export function Simulacro() {
-  const { pool, dispatch } = useStore()
+  const { state, pool, dispatch } = useStore()
   const [run, setRunState] = useState<Run | null>(null)
   const [saved, setSaved] = useState<Run | null>(loadRun)
   const [result, setResult] = useState<{ items: SimItem[]; totalMs: number } | null>(null)
@@ -81,7 +81,7 @@ export function Simulacro() {
     setSaved(null)
     const used = new Set<string>()
     setRun({
-      blocks: SIMULACRO.map((b) => ({ label: b.label, section: b.section, minutes: b.minutes, qs: simulacroBlock(pool, b, used) })).filter(
+      blocks: SIMULACRO.map((b) => ({ label: b.label, section: b.section, minutes: b.minutes, qs: simulacroBlock(pool, b, used, state.attempts) })).filter(
         (b) => b.qs.length > 0,
       ),
       b: 0,
